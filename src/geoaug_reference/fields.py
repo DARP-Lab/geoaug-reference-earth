@@ -42,6 +42,7 @@ def correlated_field_3d_to_npy(path: str | Path, shape, ranges_m, spacing_m, rng
         vertical = gaussian_filter(vertical, sigma=max(rs/ds,0.6), mode="reflect")
         vertical = standardized(vertical)
         field += lateral[..., None] * vertical[None, None, :]
+    # Add a weaker stationary lateral component and a weaker vertical component.
     lateral_bg = standardized(gaussian_filter(rng.normal(size=(nx, ny)).astype(np.float32), sigma=(max(1.6*rx/dx,0.6), max(1.6*ry/dy,0.6)), mode="reflect"))
     vertical_bg = standardized(gaussian_filter(rng.normal(size=ns).astype(np.float32), sigma=max(1.6*rs/ds,0.6), mode="reflect"))
     field += 0.35 * lateral_bg[..., None] + 0.25 * vertical_bg[None, None, :]

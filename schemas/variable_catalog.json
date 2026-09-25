@@ -1,0 +1,228 @@
+{
+  "version": "1.0.0",
+  "native_property_domain": "TVDSS depth",
+  "native_seismic_domain": "absolute TWT",
+  "common": {
+    "geology/facies": {
+      "dtype": "int16",
+      "role": "input",
+      "units": "class index"
+    },
+    "geology/zone": {
+      "dtype": "int16",
+      "role": "input",
+      "units": "zone code"
+    },
+    "geology/depositional_element": {
+      "dtype": "int16",
+      "role": "input",
+      "units": "class index"
+    },
+    "pore_system/phi": {
+      "dtype": "float32",
+      "role": "input",
+      "units": "fraction"
+    },
+    "pore_system/pore_compliant": {
+      "dtype": "float32",
+      "role": "input",
+      "units": "fraction"
+    },
+    "pore_system/pore_reference": {
+      "dtype": "float32",
+      "role": "input",
+      "units": "fraction"
+    },
+    "pore_system/pore_stiff": {
+      "dtype": "float32",
+      "role": "input",
+      "units": "fraction"
+    },
+    "pore_system/aspect_ratio_compliant": {
+      "dtype": "float32",
+      "role": "input",
+      "units": "dimensionless"
+    },
+    "pore_system/aspect_ratio_reference": {
+      "dtype": "float32",
+      "role": "input",
+      "units": "dimensionless"
+    },
+    "pore_system/aspect_ratio_stiff": {
+      "dtype": "float32",
+      "role": "input",
+      "units": "dimensionless"
+    },
+    "pore_system/critical_phi": {
+      "dtype": "float32",
+      "role": "input",
+      "units": "fraction"
+    },
+    "fluids/Sw": {
+      "dtype": "float32",
+      "role": "input",
+      "units": "fraction"
+    },
+    "fluids/So": {
+      "dtype": "float32",
+      "role": "input",
+      "units": "fraction"
+    },
+    "fluids/Sg": {
+      "dtype": "float32",
+      "role": "input",
+      "units": "fraction"
+    },
+    "rpm_inputs/Kmatrix": {
+      "dtype": "float32",
+      "role": "input",
+      "units": "Pa"
+    },
+    "rpm_inputs/Gmatrix": {
+      "dtype": "float32",
+      "role": "input",
+      "units": "Pa"
+    },
+    "rpm_inputs/rho_matrix": {
+      "dtype": "float32",
+      "role": "input",
+      "units": "kg/m3"
+    },
+    "rpm_inputs/Kfluid": {
+      "dtype": "float32",
+      "role": "input",
+      "units": "Pa"
+    },
+    "rpm_inputs/rho_fluid": {
+      "dtype": "float32",
+      "role": "input",
+      "units": "kg/m3"
+    },
+    "truth/Kdry": {
+      "dtype": "float32",
+      "role": "truth",
+      "units": "Pa"
+    },
+    "truth/Gdry": {
+      "dtype": "float32",
+      "role": "truth",
+      "units": "Pa"
+    },
+    "truth/Ksat": {
+      "dtype": "float32",
+      "role": "truth",
+      "units": "Pa"
+    },
+    "truth/rho_sat": {
+      "dtype": "float32",
+      "role": "truth",
+      "units": "kg/m3"
+    },
+    "truth/Vp": {
+      "dtype": "float32",
+      "role": "truth",
+      "units": "m/s"
+    },
+    "truth/Vs": {
+      "dtype": "float32",
+      "role": "truth",
+      "units": "m/s"
+    },
+    "truth/Ip": {
+      "dtype": "float32",
+      "role": "derived",
+      "units": "kg/(m2 s)"
+    },
+    "truth/Is": {
+      "dtype": "float32",
+      "role": "derived",
+      "units": "kg/(m2 s)"
+    },
+    "truth/VpVs": {
+      "dtype": "float32",
+      "role": "derived",
+      "units": "dimensionless"
+    },
+    "mapping/twt_s": {
+      "dtype": "float32",
+      "role": "coordinate",
+      "units": "s"
+    },
+    "seismic/time/PS01-PS05": {
+      "dtype": "float32",
+      "role": "observation",
+      "units": "relative amplitude"
+    },
+    "seismic/time/FULL": {
+      "dtype": "float32",
+      "role": "observation",
+      "units": "relative amplitude"
+    },
+    "seismic/depth_aligned/PS01-PS05": {
+      "dtype": "float32",
+      "role": "derived observation",
+      "units": "relative amplitude"
+    },
+    "seismic/depth_aligned/FULL": {
+      "dtype": "float32",
+      "role": "derived observation",
+      "units": "relative amplitude"
+    }
+  },
+  "buzios": {
+    "mineralogy/calcite": {
+      "role": "input",
+      "units": "fraction"
+    },
+    "mineralogy/dolomite": {
+      "role": "input",
+      "units": "fraction"
+    },
+    "mineralogy/clay": {
+      "role": "input",
+      "units": "fraction"
+    },
+    "diagenesis/diagenesis_index": {
+      "role": "input",
+      "units": "dimensionless"
+    },
+    "diagenesis/cementation_index": {
+      "role": "input",
+      "units": "dimensionless"
+    },
+    "diagenesis/patch_saturation_index": {
+      "role": "truth-only",
+      "units": "fraction"
+    }
+  },
+  "seal": {
+    "mineralogy/quartz": {
+      "role": "input",
+      "units": "fraction"
+    },
+    "mineralogy/clay": {
+      "role": "input",
+      "units": "fraction"
+    },
+    "mineralogy/calcite": {
+      "role": "input",
+      "units": "fraction"
+    },
+    "diagenesis/compaction_index": {
+      "role": "input",
+      "units": "dimensionless"
+    },
+    "diagenesis/cement_fraction": {
+      "role": "input",
+      "units": "fraction"
+    },
+    "diagenesis/stress_index": {
+      "role": "input",
+      "units": "dimensionless"
+    },
+    "fluids/gas_probability": {
+      "role": "input",
+      "units": "fraction"
+    }
+  }
+}

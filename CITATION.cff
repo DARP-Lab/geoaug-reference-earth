@@ -6,7 +6,7 @@ version: "1.0.0"
 date-released: "2026-09-25"
 authors:
   - name: "DeepLab GeoAug team"
-repository-code: "https://github.com/DARP-Lab/geoaug-reference-earth"
+repository-code: "TO_BE_ASSIGNED"
 abstract: >-
   Integrated regional 3-D synthetic geological-geophysical reference Earths
   for the Buzios carbonate and SEAL deep-water siliciclastic analogues,

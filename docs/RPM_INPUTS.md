@@ -94,6 +94,7 @@ Later, repeat with soft-sand, constant-cement or other candidate models using ex
 
 Do not train/tune a candidate model on the held-out OOD region using `/truth`. Hyperparameters must be estimated from the designated training region/wells only.
 
+
 ## Extracting an RPM-ready virtual well
 
 Use the NPY extractor with `--mode rpm` to create a depth-aligned CSV containing only conditioning variables and DEM/RPM inputs, without the independent `/truth` targets:

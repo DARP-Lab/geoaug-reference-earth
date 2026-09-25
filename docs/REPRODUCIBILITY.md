@@ -36,6 +36,7 @@ python scripts/export_npy.py outputs/full_resolution_hdf5/buzios/Buzios_3x3km.h5
   --output exported_npy
 ```
 
+
 ## HDF5 alternative
 
 For a single-file representation, use `scripts/generate_models_hdf5.py`. The NPY backend remains the preferred full-resolution route because it avoids large-container write overhead on regional grids.

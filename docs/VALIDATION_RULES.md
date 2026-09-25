@@ -26,6 +26,7 @@ Increasing dolomite fraction should, in aggregate, increase effective matrix den
 
 Increasing cement should stiffen the dry frame in aggregate. Increasing gas saturation should reduce effective fluid bulk modulus.
 
+
 ## Seismic gates
 
 When seismic is present, all six outputs must exist:

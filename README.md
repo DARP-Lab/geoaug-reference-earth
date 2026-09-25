@@ -2,7 +2,7 @@
 
 **Integrated regional 3-D geological, petrophysical, rock-physics and seismic synthetic benchmark**
 
-Developed in the Petrobras Data Augmentation project by DeepLab — Laboratory of Geophysics, Institute of Geosciences, Unicamp, with financial support from Petrobras under Cooperation Agreement No. 0050.0126254.24.9.
+Developed in the Petrobras Data Augmentation project by DeepLab — Laboratory of Geophysics, Institute of Geosciences, Unicamp.
 
 > **Important:** the benchmark contains synthetic analogues. It does not reproduce proprietary field geometry and does not contain proprietary coordinates or measured Petrobras data.
 
@@ -65,7 +65,7 @@ The figures below are **reduced-grid quick-validation examples** generated with 
 
 ![SEAL full stack](docs/figures/seal_vertical_full_stack.png)
 
-Additional facies and Vp sections are available in `docs/figures/`.
+Additional facies and Vp sections are available in [`docs/figures/`](docs/figures/).
 
 ## Repository structure
 
@@ -161,30 +161,67 @@ python scripts/extract_virtual_wells_npy.py \
   --output wells/BUZ_W01.csv
 ```
 
-## Ground truth and optional benchmark experiments
+See [`docs/GUIA_1P_EXTRACAO_POCOS_VIRTUAIS.pdf`](docs/GUIA_1P_EXTRACAO_POCOS_VIRTUAIS.pdf).
 
-The model explicitly stores independent reference quantities such as `Kdry`, `Gdry`, `Ksat`, `rho_sat`, `Vp`, `Vs`, `Ip`, `Is` and `Vp/Vs`, alongside the causal input state.
+## What is ground truth?
 
-Candidate methods such as DEM, soft-sand or constant-cement can therefore be evaluated **without using the truth variables as inputs**. This is an optional experimental layer; the primary product is the fully observed Synthetic Reference Earth.
+The model explicitly stores independent reference quantities such as:
+
+```text
+Kdry, Gdry, Ksat, rho_sat, Vp, Vs, Ip, Is, Vp/Vs
+```
+
+alongside causal inputs such as:
+
+```text
+facies, mineral fractions, porosity, pore fractions, pore aspect ratios,
+fluid saturations, Kmatrix, Gmatrix, rho_matrix, Kfluid, rho_fluid,
+diagenesis/cementation/compaction variables
+```
+
+Candidate methods such as DEM, soft-sand or constant-cement can therefore be evaluated **without using the truth variables as inputs**.
+
+## Possible benchmark experiments
+
+The reference Earth can support multiple experimental designs without changing the underlying synthetic Earth:
+
+- rock-physics forward-model comparison;
+- inversion versus known truth;
+- data augmentation versus no augmentation;
+- well-based blind validation;
+- spatial ID/OOD tests;
+- geological/petrophysical OOD tests;
+- uncertainty and calibration studies.
+
+These are **optional experimental layers**. They are not required to construct the Reference Earth.
+
+## Documentation
+
+- [English Design and User Guide](docs/User_Guide_EN.pdf)
+- [Guia de Projeto e Usuário — Português](docs/User_Guide_PT.pdf)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Data dictionary](docs/DATA_DICTIONARY.md)
+- [RPM / DEM inputs](docs/RPM_INPUTS.md)
+- [Validation rules](docs/VALIDATION_RULES.md)
+- [Reproducibility](docs/REPRODUCIBILITY.md)
+- [Model limitations](docs/MODEL_LIMITATIONS.md)
 
 ## Dataset distribution
 
-The full-resolution volumes are multi-gigabyte and should **not** be committed to GitHub.
+The full-resolution volumes are multi-gigabyte and should **not** be committed to GitHub. The recommended release architecture is:
 
-- **GitHub:** source code, documentation, tests, examples and small quick-validation artifacts.
-- **Zenodo:** immutable release archive and DOI, including selected datasets or dataset manifests.
-- **Large full-resolution volumes:** Zenodo record when size permits, or an institutional/project data repository linked from the DOI record.
+- **GitHub:** source code, documentation, tests, examples and small quick-validation artifacts;
+- **Zenodo:** immutable release archive and DOI, including selected datasets or dataset manifests;
+- **large full-resolution volumes:** Zenodo record when size permits, or an institutional/project data repository linked from the DOI record.
+
+See [`data/README.md`](data/README.md) and [`docs/GITHUB_ZENODO_RELEASE_PLAN.md`](docs/GITHUB_ZENODO_RELEASE_PLAN.md).
 
 ## Citation
 
-A draft `CITATION.cff` is included. Author order and final DOI should be confirmed before public release.
+A draft citation file is provided in [`CITATION.cff`](CITATION.cff). Author order and final DOI should be confirmed before the public release.
 
-## Institutional delivery, access and release status
+## License and release status
 
-This repository is currently a **private institutional delivery** to Petrobras under Cooperation Agreement No. 0050.0126254.24.9. External repository access is restricted to designated Petrobras reviewers.
+This staging package is being prepared for Petrobras delivery. **No public reuse license is asserted here.** Licensing and public-release status must be confirmed before making the repository public.
 
-**No public reuse license is asserted yet.** Licensing, authorship, dataset terms and any public-release/Zenodo decision must be confirmed before making the repository public.
-
-## Acknowledgment
-
-This work was supported by Petrobras under Cooperation Agreement No. 0050.0126254.24.9.
+See [`LICENSE_STATUS.md`](LICENSE_STATUS.md).

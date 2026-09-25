@@ -1,0 +1,165 @@
+{
+  "validation_profile": "reduced-grid quick validation (31 x 31 lateral grid)",
+  "purpose": "fast end-to-end QA; not a substitute for validating full-resolution static models",
+  "buzios": {
+    "model_root": "outputs/quick_validation_npy/buzios/Buzios_3x3km_quick_validation",
+    "status": "PASS",
+    "metrics": {
+      "sample_count": 204174,
+      "mineral_closure_max_abs_error": 1.1920928955078125e-07,
+      "fluid_closure_max_abs_error": 0.0,
+      "pore_closure_max_abs_error": 1.1920928955078125e-07,
+      "aspect_ratio_order_fraction": 1.0,
+      "vp_min_m_s": 2628.632568359375,
+      "vp_max_m_s": 5976.59326171875,
+      "vs_min_m_s": 1096.166748046875,
+      "rho_min_kg_m3": 2259.032470703125,
+      "rho_max_kg_m3": 2712.30859375,
+      "density_mass_balance_max_abs_kg_m3": 0.0,
+      "vp_reconstruction_max_abs_m_s": 0.0,
+      "vs_reconstruction_max_abs_m_s": 0.0,
+      "median_within_facies_corr_phi_vp": -0.9659508623518703,
+      "median_within_facies_corr_phi_rho": -0.9935092091109072,
+      "corr_dolomite_rho_matrix": 0.8105506394617235
+    },
+    "gates": [
+      {
+        "name": "mineral_closure",
+        "pass": true,
+        "value": 1.1920928955078125e-07
+      },
+      {
+        "name": "fluid_closure",
+        "pass": true,
+        "value": 0.0
+      },
+      {
+        "name": "pore_closure",
+        "pass": true,
+        "value": 1.1920928955078125e-07
+      },
+      {
+        "name": "aspect_ratio_order",
+        "pass": true,
+        "value": 1.0
+      },
+      {
+        "name": "conditional_phi_vp",
+        "pass": true,
+        "value": -0.9659508623518703
+      },
+      {
+        "name": "conditional_phi_rho",
+        "pass": true,
+        "value": -0.9935092091109072
+      },
+      {
+        "name": "mass_balance",
+        "pass": true,
+        "value": 0.0
+      },
+      {
+        "name": "elastic_reconstruction",
+        "pass": true,
+        "value": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "dolomite_heavier_matrix",
+        "pass": true,
+        "value": 0.8105506394617235
+      },
+      {
+        "name": "seismic_products",
+        "pass": true,
+        "value": true
+      }
+    ]
+  },
+  "seal": {
+    "model_root": "outputs/quick_validation_npy/seal/SEAL_5x5km_quick_validation",
+    "status": "PASS",
+    "metrics": {
+      "sample_count": 149328,
+      "mineral_closure_max_abs_error": 1.1920928955078125e-07,
+      "fluid_closure_max_abs_error": 1.1920928955078125e-07,
+      "pore_closure_max_abs_error": 1.1920928955078125e-07,
+      "aspect_ratio_order_fraction": 1.0,
+      "vp_min_m_s": 1577.8660888671875,
+      "vp_max_m_s": 4473.12109375,
+      "vs_min_m_s": 741.37109375,
+      "rho_min_kg_m3": 2088.15966796875,
+      "rho_max_kg_m3": 2601.4052734375,
+      "density_mass_balance_max_abs_kg_m3": 0.0,
+      "vp_reconstruction_max_abs_m_s": 0.0,
+      "vs_reconstruction_max_abs_m_s": 0.0,
+      "median_within_facies_corr_phi_vp": -0.9051590937752819,
+      "median_within_facies_corr_phi_rho": -0.9961857086063299,
+      "corr_cement_Kdry": 0.9759210889150279,
+      "corr_Sg_Kfluid": -0.5146749159471011
+    },
+    "gates": [
+      {
+        "name": "mineral_closure",
+        "pass": true,
+        "value": 1.1920928955078125e-07
+      },
+      {
+        "name": "fluid_closure",
+        "pass": true,
+        "value": 1.1920928955078125e-07
+      },
+      {
+        "name": "pore_closure",
+        "pass": true,
+        "value": 1.1920928955078125e-07
+      },
+      {
+        "name": "aspect_ratio_order",
+        "pass": true,
+        "value": 1.0
+      },
+      {
+        "name": "conditional_phi_vp",
+        "pass": true,
+        "value": -0.9051590937752819
+      },
+      {
+        "name": "conditional_phi_rho",
+        "pass": true,
+        "value": -0.9961857086063299
+      },
+      {
+        "name": "mass_balance",
+        "pass": true,
+        "value": 0.0
+      },
+      {
+        "name": "elastic_reconstruction",
+        "pass": true,
+        "value": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "cement_stiffening",
+        "pass": true,
+        "value": 0.9759210889150279
+      },
+      {
+        "name": "gas_softens_fluid",
+        "pass": true,
+        "value": -0.5146749159471011
+      },
+      {
+        "name": "seismic_products",
+        "pass": true,
+        "value": true
+      }
+    ]
+  },
+  "release_version": "1.0.0"
+}
