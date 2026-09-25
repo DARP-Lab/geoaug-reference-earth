@@ -218,7 +218,7 @@ See [`data/README.md`](data/README.md) and [`docs/GITHUB_ZENODO_RELEASE_PLAN.md`
 
 ## Citation
 
-A draft citation file is provided in [`CITATION.cff`](CITATION.cff). Author order and final DOI should be confirmed before the public release.
+A draft citation file is provided in [`CITATION.cff`](CITATION.cff).
 
 ## License and release status
 
