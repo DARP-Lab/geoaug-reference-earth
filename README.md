@@ -2,7 +2,7 @@
 
 **Integrated regional 3-D geological, petrophysical, rock-physics and seismic synthetic benchmark**
 
-Developed in the Petrobras Data Augmentation project by DeepLab — Laboratory of Geophysics, Institute of Geosciences, Unicamp.
+Developed in the Petrobras Data Augmentation project by DeepLab — Laboratory of Geophysics, Institute of Geosciences, Unicamp, with financial support from Petrobras under Cooperation Agreement No. 0050.0126254.24.9.
 
 > **Important:** the benchmark contains synthetic analogues. It does not reproduce proprietary field geometry and does not contain proprietary coordinates or measured Petrobras data.
 
@@ -179,6 +179,12 @@ The full-resolution volumes are multi-gigabyte and should **not** be committed t
 
 A draft `CITATION.cff` is included. Author order and final DOI should be confirmed before public release.
 
-## License and release status
+## Institutional delivery, access and release status
 
-This repository is currently being prepared for Petrobras delivery. **No public reuse license is asserted yet.** Licensing and public-release status must be confirmed before making the repository public.
+This repository is currently a **private institutional delivery** to Petrobras under Cooperation Agreement No. 0050.0126254.24.9. External repository access is restricted to designated Petrobras reviewers.
+
+**No public reuse license is asserted yet.** Licensing, authorship, dataset terms and any public-release/Zenodo decision must be confirmed before making the repository public.
+
+## Acknowledgment
+
+This work was supported by Petrobras under Cooperation Agreement No. 0050.0126254.24.9.
