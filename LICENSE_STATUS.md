@@ -1,6 +1,6 @@
 # License status
 
-This repository is currently a **delivery/staging version** prepared for technical sharing with Petrobras.
+This repository is currently a **private institutional delivery** prepared for Petrobras under Cooperation Agreement No. 0050.0126254.24.9.
 
 No public open-source or open-data license is granted by this file.
 
@@ -13,3 +13,7 @@ Before any public release, the project team should explicitly confirm:
 5. whether GitHub and Zenodo records may be made public.
 
 Until those decisions are documented, treat the material as project-delivery material rather than an openly licensed public resource.
+
+## Current distribution scope
+
+Access is restricted to the project team and designated Petrobras technical reviewers. This private sharing does not grant redistribution rights and does not constitute an open-source or open-data release.
