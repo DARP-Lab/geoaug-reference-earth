@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This repository is a reproducible technical delivery of the GeoAug Reference Earth synthetic regional reference Earths developed in the Data Augmentation project.
+This repository is a reproducible technical delivery of the GeoAug Reference Earth synthetic regional reference Earths developed in the Data Augmentation project under Petrobras–UNICAMP Cooperation Agreement No. 0050.0126254.24.9.
 
 ## What is delivered
 
@@ -27,3 +27,7 @@ The repository does not contain proprietary Petrobras measurements, proprietary 
 4. Run the quick validation.
 5. Generate the full-resolution models if desired.
 6. Extract one or more virtual wells and compare causal inputs, elastic truth and seismic response.
+
+## Distribution status
+
+This repository is maintained as a **private institutional delivery**. Access should be limited to the project team and the designated Petrobras technical reviewers until an explicit decision is made regarding licensing and public release.
