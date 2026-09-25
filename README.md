@@ -2,7 +2,7 @@
 
 **Integrated regional 3-D geological, petrophysical, rock-physics and seismic synthetic benchmark**
 
-Developed in the Petrobras Data Augmentation project by DeepLab — Laboratory of Geophysics, Institute of Geosciences, Unicamp.
+Developed in the Petrobras Data Augmentation project by DeepLab — Laboratory of Geophysics, Institute of Geosciences, Unicamp, with financial support from Petrobras under Cooperation Agreement No. 0050.0126254.24.9.
 
 > **Important:** the benchmark contains synthetic analogues. It does not reproduce proprietary field geometry and does not contain proprietary coordinates or measured Petrobras data.
 
@@ -220,8 +220,14 @@ See [`data/README.md`](data/README.md) and [`docs/GITHUB_ZENODO_RELEASE_PLAN.md`
 
 A draft citation file is provided in [`CITATION.cff`](CITATION.cff).
 
-## License and release status
+## Institutional delivery, access and release status
 
-This staging package is being prepared for Petrobras delivery. **No public reuse license is asserted here.** Licensing and public-release status must be confirmed before making the repository public.
+This repository is the **private institutional v1.0.0 delivery** prepared for Petrobras under Cooperation Agreement No. 0050.0126254.24.9. External access is restricted to designated Petrobras technical reviewers.
+
+**No public reuse license is asserted here.** Licensing, authorship, dataset terms and any later public GitHub/Zenodo release must be confirmed separately.
 
 See [`LICENSE_STATUS.md`](LICENSE_STATUS.md).
+
+## Acknowledgment
+
+This work was supported by Petrobras under Cooperation Agreement No. 0050.0126254.24.9.
