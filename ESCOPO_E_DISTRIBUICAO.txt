@@ -1,0 +1,5 @@
+Pacote técnico completo preparado para entrega institucional no âmbito Petrobras–UNICAMP.
+Termo de Cooperação: 0050.0126254.24.9.
+Acesso externo restrito aos revisores técnicos Petrobras designados pelo coordenador do projeto.
+Não destinado, por si só, a publicação pública.
+Não há licença open source ou open data aplicada neste pacote.
