@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 title: "GeoAug Reference Earth"
-message: "Please cite the archived release and associated publication when available. Author list and DOI are to be finalized before public release."
+message: "Institutional v1.0.0 delivery. Author list and DOI are to be finalized before any public archival release."
 type: software
 version: "1.0.0"
 date-released: "2026-09-25"
 authors:
   - name: "DeepLab GeoAug team"
-repository-code: "TO_BE_ASSIGNED"
+repository-code: "https://github.com/DARP-Lab/geoaug-reference-earth"
 abstract: >-
   Integrated regional 3-D synthetic geological-geophysical reference Earths
   for the Buzios carbonate and SEAL deep-water siliciclastic analogues,
