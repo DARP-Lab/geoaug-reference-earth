@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Generated full-resolution models
+outputs/full_resolution_models/
+outputs/quick_validation/
+*.h5
+*.hdf5
+*.npy
+
+# Local notebooks / caches
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Large archives
+*.zip
+*.tar
+*.tar.gz
