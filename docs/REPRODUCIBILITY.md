@@ -13,7 +13,7 @@ python scripts/generate_models.py --scenario all --profile full --stage all --ou
 ## Quick-validation command
 
 ```bash
-python scripts/generate_models.py --scenario all --profile quick --stage all --output outputs/quick_validation_npy
+python scripts/generate_models.py --scenario all --profile quick --stage all --output outputs/quick_validation
 ```
 
 ## Partial reruns
