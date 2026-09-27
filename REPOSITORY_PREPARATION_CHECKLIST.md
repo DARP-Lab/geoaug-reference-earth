@@ -1,6 +1,6 @@
 # Repository preparation checklist
 
-## Already staged
+## Completed for institutional v1.0.0 delivery
 
 - [x] Independent copy created; original project Drive material remains untouched.
 - [x] Source code copied into repository layout.
@@ -9,19 +9,18 @@
 - [x] Example virtual wells included.
 - [x] Vertical sections generated for facies, porosity, Vp and FULL stack.
 - [x] 3-D orthogonal porosity visualizations generated.
-- [x] README draft created.
-- [x] GitHub/Zenodo release plan created.
+- [x] README and technical documentation included.
 - [x] Large full-resolution arrays excluded from Git history.
+- [x] GitHub organization / owner confirmed: DARP-Lab.
+- [x] Repository name confirmed: geoaug-reference-earth.
+- [x] Initial visibility confirmed: private.
+- [x] Petrobras acknowledgement and Cooperation Agreement No. 0050.0126254.24.9 recorded.
 
-## Decisions required before public release
+## Decisions required before any public release
 
-- [ ] Confirm final GitHub organization / owner.
-- [ ] Confirm final repository name.
-- [ ] Confirm public vs private visibility.
 - [ ] Confirm software license.
 - [ ] Confirm dataset terms of use.
 - [ ] Confirm final authors / contributors / ORCIDs.
-- [ ] Confirm Petrobras acknowledgement wording.
-- [ ] Confirm public-release approval.
+- [ ] Obtain explicit approval for public dissemination.
 - [ ] Decide where full-resolution datasets will be hosted.
-- [ ] Replace draft citation metadata with final DOI after Zenodo release.
+- [ ] Replace provisional citation metadata with final DOI after Zenodo/public archival release.
