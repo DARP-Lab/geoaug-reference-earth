@@ -24,8 +24,8 @@ from geoaug_reference.config import load_config
 from geoaug_reference.generator import _surface_geometry
 
 FIG=ROOT/'outputs'/'report_figures'; FIG.mkdir(parents=True,exist_ok=True)
-BROOT=ROOT/'outputs'/'quick_validation_npy'/'buzios'/'Buzios_3x3km_quick_validation'
-SROOT=ROOT/'outputs'/'quick_validation_npy'/'seal'/'SEAL_5x5km_quick_validation'
+BROOT=ROOT/'outputs'/'quick_validation'/'buzios'/'Buzios_3x3km_quick_validation'
+SROOT=ROOT/'outputs'/'quick_validation'/'seal'/'SEAL_5x5km_quick_validation'
 
 
 def ensure_quick_validation_data():
@@ -34,7 +34,7 @@ def ensure_quick_validation_data():
     subprocess.run([
         sys.executable, str(ROOT/'scripts/generate_models.py'),
         '--scenario','all','--profile','quick','--stage','all',
-        '--output', str(ROOT/'outputs/quick_validation_npy'),
+        '--output', str(ROOT/'outputs/quick_validation'),
         '--z-chunk','24','--xy-block','16'
     ], check=True, cwd=ROOT)
     for scenario, model in [
@@ -42,7 +42,7 @@ def ensure_quick_validation_data():
     ]:
         subprocess.run([
             sys.executable, str(ROOT/'scripts/validate_models.py'), str(model),
-            '--output', str(ROOT/'outputs/quick_validation_npy'/scenario/'validation.json')
+            '--output', str(ROOT/'outputs/quick_validation'/scenario/'validation.json')
         ], check=True, cwd=ROOT)
 
 
@@ -157,8 +157,8 @@ def build():
     if not all(path.exists() for path in needed):
         ensure_quick_validation_data()
         arch=architecture_figure(); surf=full_resolution_surfaces(); cross=crossplots(); seis=seismic_sections()
-        bv=json.loads((ROOT/'outputs/quick_validation_npy/buzios/validation.json').read_text())
-        sv=json.loads((ROOT/'outputs/quick_validation_npy/seal/validation.json').read_text())
+        bv=json.loads((ROOT/'outputs/quick_validation/buzios/validation.json').read_text())
+        sv=json.loads((ROOT/'outputs/quick_validation/seal/validation.json').read_text())
     else:
         summary=json.loads(summary_path.read_text(encoding='utf-8'))
         bv=summary['buzios']; sv=summary['seal']
