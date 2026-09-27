@@ -195,6 +195,10 @@ The reference Earth can support multiple experimental designs without changing t
 
 These are **optional experimental layers**. They are not required to construct the Reference Earth.
 
+## QA status
+
+The institutional v1.0.0 delivery has passed deterministic reduced-grid end-to-end QA for both Búzios and SEAL, including NPY and HDF5 validation, seismic generation and virtual-well extraction. See the [technical QA report](QA_REPORT.md) for the tested scope and limitations.
+
 ## Documentation
 
 - [English Design and User Guide](docs/User_Guide_EN.pdf)
@@ -205,6 +209,7 @@ These are **optional experimental layers**. They are not required to construct t
 - [Validation rules](docs/VALIDATION_RULES.md)
 - [Reproducibility](docs/REPRODUCIBILITY.md)
 - [Model limitations](docs/MODEL_LIMITATIONS.md)
+- [Technical QA report](QA_REPORT.md)
 
 ## Dataset distribution
 
