@@ -2,6 +2,11 @@
   "release_version": "1.0.0",
   "files": [
     {
+      "path": ".github/workflows/qa.yml",
+      "size_bytes": 1492,
+      "sha256": "29762fb29e53da6fa98d1a689d5b414d2e8e8cc457b4a54da177772cfd1bcc01"
+    },
+    {
       "path": ".gitignore",
       "size_bytes": 279,
       "sha256": "79468e05c45c47a67ab30ecf25d4b71ce750cadbf5f919cc6b2d16598fefc39f"
@@ -197,6 +202,11 @@
       "sha256": "4b0d101997ac39b9226943155fcdd7007698636d7ddcca86273f71afea14242e"
     },
     {
+      "path": "QA_REPORT.md",
+      "size_bytes": 4528,
+      "sha256": "50c352814527c5e404aa9ab537c1b63fda65100952428ac28293d1503ec1c9fc"
+    },
+    {
       "path": "quick_validation/quick_validation_buzios_complete_virtual_well.csv",
       "size_bytes": 737642,
       "sha256": "a061fbebc4323f6898bbf0fa0cd23e4b510ec75cb5d2abdc1be06c91c7269d9a"
@@ -285,6 +295,11 @@
       "path": "scripts/make_virtual_well_guide.py",
       "size_bytes": 6221,
       "sha256": "cb8ee5706c7db27878ce5d85dd5ad6e86a455c5a7199cb3d99d4709fa4eb8eda"
+    },
+    {
+      "path": "scripts/update_checksums.py",
+      "size_bytes": 1427,
+      "sha256": "4030afb82192d4425a40dd4c68b46178b4db7bcefe395c506e7ac6d2e73c899f"
     },
     {
       "path": "scripts/validate_models_hdf5.py",
