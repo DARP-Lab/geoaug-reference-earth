@@ -45,5 +45,6 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add docs/User_Guide_EN.pdf docs/User_Guide_PT.pdf SHA256SUMS.json
             git commit -m "Regenerate user guides and checksums after QA [skip ci]"
-            git push
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
