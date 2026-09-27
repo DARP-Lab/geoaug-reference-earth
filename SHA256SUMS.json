@@ -3,8 +3,8 @@
   "files": [
     {
       "path": ".github/workflows/qa.yml",
-      "size_bytes": 1551,
-      "sha256": "16b535761216e4874e64ce830ffbfd0a967a2e0c781691f8122d1a80a0493be3"
+      "size_bytes": 1710,
+      "sha256": "ef193ad10bccd6156a89886cd28edc3bdf926888f0a34031158a506f82ddcde6"
     },
     {
       "path": ".gitignore",
@@ -134,12 +134,12 @@
     {
       "path": "docs/User_Guide_EN.pdf",
       "size_bytes": 1330123,
-      "sha256": "822d31831afa5734d5064aeaa5fcea2ef71ffbe9f47b1ce8678c394c800fcf63"
+      "sha256": "9cb4aa193357ba07c37516e031a51c74cae8238fe818102f624f2aff13df4296"
     },
     {
       "path": "docs/User_Guide_PT.pdf",
       "size_bytes": 1341567,
-      "sha256": "c330232a0d2dd42d161e41e6120be271b0b11eac2b6ce76b5f3328a461a43b64"
+      "sha256": "89eab0c149acc906346e6a55460692d52d5f3d5b295434c54b5a89bc12ceed68"
     },
     {
       "path": "docs/VALIDATION_RULES.md",
@@ -258,8 +258,8 @@
     },
     {
       "path": "schemas/variable_catalog.json",
-      "size_bytes": 5002,
-      "sha256": "51aa991c64b60f1616e717d2747098500a29217afe57e9377fc6eadb9f821f73"
+      "size_bytes": 8222,
+      "sha256": "fef295ab45a05120a16b96dbebf98c356373a81f1a670ab6600e806a86d38017"
     },
     {
       "path": "scripts/export_npy.py",
