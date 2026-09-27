@@ -106,7 +106,7 @@ fluids/
 
 - `scripts/extract_virtual_wells_npy.py`: complete NPY virtual-well extractor (single or batch).
 - `examples/virtual_well_locations.csv`: batch-location template.
-- `examples/quick_validation_buzios_complete_virtual_well.csv`: complete Búzios quick-validation example.
-- `examples/quick_validation_seal_complete_virtual_well.csv`: complete SEAL quick-validation example.
+- `quick_validation/quick_validation_buzios_complete_virtual_well.csv`: complete Búzios quick-validation example.
+- `quick_validation/quick_validation_seal_complete_virtual_well.csv`: complete SEAL quick-validation example.
 - `docs/GUIA_1P_EXTRACAO_POCOS_VIRTUAIS.md`: editable one-page guide source.
 - `docs/GUIA_1P_EXTRACAO_POCOS_VIRTUAIS.pdf`: one-page user guide.
