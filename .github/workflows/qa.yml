@@ -34,14 +34,16 @@ jobs:
         run: |
           python scripts/make_report_en.py
           python scripts/make_report_pt.py
-      - name: Commit regenerated guides if needed
+      - name: Refresh checksum manifest
+        run: python scripts/update_checksums.py
+      - name: Commit regenerated artifacts if needed
         run: |
-          if git diff --quiet -- docs/User_Guide_EN.pdf docs/User_Guide_PT.pdf; then
-            echo "Guides are current."
+          if git diff --quiet -- docs/User_Guide_EN.pdf docs/User_Guide_PT.pdf SHA256SUMS.json; then
+            echo "Generated artifacts are current."
           else
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add docs/User_Guide_EN.pdf docs/User_Guide_PT.pdf
-            git commit -m "Regenerate user guides after QA [skip ci]"
+            git add docs/User_Guide_EN.pdf docs/User_Guide_PT.pdf SHA256SUMS.json
+            git commit -m "Regenerate user guides and checksums after QA [skip ci]"
             git push
           fi
