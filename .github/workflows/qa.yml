@@ -8,9 +8,17 @@ on:
       - "src/**"
       - "scripts/**"
       - "configs/**"
+      - "schemas/**"
       - "tests/**"
-      - "docs/assets/**"
+      - "examples/**"
+      - "quick_validation/**"
+      - "docs/**"
+      - "data/**"
+      - "*.md"
+      - "*.cff"
+      - "*.txt"
       - "requirements.txt"
+      - "run_full_models.*"
   workflow_dispatch:
 
 permissions:
