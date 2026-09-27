@@ -3,6 +3,36 @@
   "native_property_domain": "TVDSS depth",
   "native_seismic_domain": "absolute TWT",
   "common": {
+    "coordinates/x_m": {
+      "dtype": "float64",
+      "role": "coordinate",
+      "units": "m"
+    },
+    "coordinates/y_m": {
+      "dtype": "float64",
+      "role": "coordinate",
+      "units": "m"
+    },
+    "coordinates/z_tvdss_m": {
+      "dtype": "float64",
+      "role": "coordinate",
+      "units": "m TVDSS"
+    },
+    "geology/top_depth_m": {
+      "dtype": "float32",
+      "role": "coordinate",
+      "units": "m TVDSS"
+    },
+    "geology/base_depth_m": {
+      "dtype": "float32",
+      "role": "coordinate",
+      "units": "m TVDSS"
+    },
+    "geology/reservoir_mask": {
+      "dtype": "uint8",
+      "role": "coordinate mask",
+      "units": "boolean"
+    },
     "geology/facies": {
       "dtype": "int16",
       "role": "input",
@@ -148,81 +178,179 @@
       "role": "coordinate",
       "units": "s"
     },
-    "seismic/time/PS01-PS05": {
-      "dtype": "float32",
-      "role": "observation",
-      "units": "relative amplitude"
-    },
     "seismic/time/FULL": {
       "dtype": "float32",
       "role": "observation",
-      "units": "relative amplitude"
-    },
-    "seismic/depth_aligned/PS01-PS05": {
-      "dtype": "float32",
-      "role": "derived observation",
       "units": "relative amplitude"
     },
     "seismic/depth_aligned/FULL": {
       "dtype": "float32",
       "role": "derived observation",
       "units": "relative amplitude"
+    },
+    "mapping/top_twt_s": {
+      "dtype": "float32",
+      "role": "coordinate",
+      "units": "s"
+    },
+    "mapping/base_twt_s": {
+      "dtype": "float32",
+      "role": "coordinate",
+      "units": "s"
+    },
+    "seismic/time/twt_s": {
+      "dtype": "float64",
+      "role": "coordinate",
+      "units": "s"
+    },
+    "seismic/time/PS01": {
+      "dtype": "float32",
+      "role": "observation",
+      "units": "relative amplitude"
+    },
+    "seismic/time/PS01_clean": {
+      "dtype": "float32",
+      "role": "clean observation",
+      "units": "relative amplitude"
+    },
+    "seismic/depth_aligned/PS01": {
+      "dtype": "float32",
+      "role": "derived observation",
+      "units": "relative amplitude"
+    },
+    "seismic/time/PS02": {
+      "dtype": "float32",
+      "role": "observation",
+      "units": "relative amplitude"
+    },
+    "seismic/time/PS02_clean": {
+      "dtype": "float32",
+      "role": "clean observation",
+      "units": "relative amplitude"
+    },
+    "seismic/depth_aligned/PS02": {
+      "dtype": "float32",
+      "role": "derived observation",
+      "units": "relative amplitude"
+    },
+    "seismic/time/PS03": {
+      "dtype": "float32",
+      "role": "observation",
+      "units": "relative amplitude"
+    },
+    "seismic/time/PS03_clean": {
+      "dtype": "float32",
+      "role": "clean observation",
+      "units": "relative amplitude"
+    },
+    "seismic/depth_aligned/PS03": {
+      "dtype": "float32",
+      "role": "derived observation",
+      "units": "relative amplitude"
+    },
+    "seismic/time/PS04": {
+      "dtype": "float32",
+      "role": "observation",
+      "units": "relative amplitude"
+    },
+    "seismic/time/PS04_clean": {
+      "dtype": "float32",
+      "role": "clean observation",
+      "units": "relative amplitude"
+    },
+    "seismic/depth_aligned/PS04": {
+      "dtype": "float32",
+      "role": "derived observation",
+      "units": "relative amplitude"
+    },
+    "seismic/time/PS05": {
+      "dtype": "float32",
+      "role": "observation",
+      "units": "relative amplitude"
+    },
+    "seismic/time/PS05_clean": {
+      "dtype": "float32",
+      "role": "clean observation",
+      "units": "relative amplitude"
+    },
+    "seismic/depth_aligned/PS05": {
+      "dtype": "float32",
+      "role": "derived observation",
+      "units": "relative amplitude"
+    },
+    "seismic/time/FULL_clean": {
+      "dtype": "float32",
+      "role": "clean observation",
+      "units": "relative amplitude"
     }
   },
   "buzios": {
     "mineralogy/calcite": {
       "role": "input",
-      "units": "fraction"
+      "units": "fraction",
+      "dtype": "float32"
     },
     "mineralogy/dolomite": {
       "role": "input",
-      "units": "fraction"
+      "units": "fraction",
+      "dtype": "float32"
     },
     "mineralogy/clay": {
       "role": "input",
-      "units": "fraction"
+      "units": "fraction",
+      "dtype": "float32"
     },
     "diagenesis/diagenesis_index": {
       "role": "input",
-      "units": "dimensionless"
+      "units": "dimensionless",
+      "dtype": "float32"
     },
     "diagenesis/cementation_index": {
       "role": "input",
-      "units": "dimensionless"
+      "units": "dimensionless",
+      "dtype": "float32"
     },
     "diagenesis/patch_saturation_index": {
       "role": "truth-only",
-      "units": "fraction"
+      "units": "fraction",
+      "dtype": "float32"
     }
   },
   "seal": {
     "mineralogy/quartz": {
       "role": "input",
-      "units": "fraction"
+      "units": "fraction",
+      "dtype": "float32"
     },
     "mineralogy/clay": {
       "role": "input",
-      "units": "fraction"
+      "units": "fraction",
+      "dtype": "float32"
     },
     "mineralogy/calcite": {
       "role": "input",
-      "units": "fraction"
+      "units": "fraction",
+      "dtype": "float32"
     },
     "diagenesis/compaction_index": {
       "role": "input",
-      "units": "dimensionless"
+      "units": "dimensionless",
+      "dtype": "float32"
     },
     "diagenesis/cement_fraction": {
       "role": "input",
-      "units": "fraction"
+      "units": "fraction",
+      "dtype": "float32"
     },
     "diagenesis/stress_index": {
       "role": "input",
-      "units": "dimensionless"
+      "units": "dimensionless",
+      "dtype": "float32"
     },
     "fluids/gas_probability": {
       "role": "input",
-      "units": "fraction"
+      "units": "fraction",
+      "dtype": "float32"
     }
   }
 }
