@@ -2,7 +2,7 @@
   "validation_profile": "reduced-grid quick validation (31 x 31 lateral grid)",
   "purpose": "fast end-to-end QA; not a substitute for validating full-resolution static models",
   "buzios": {
-    "model_root": "outputs/quick_validation_npy/buzios/Buzios_3x3km_quick_validation",
+    "model_root": "outputs/quick_validation/buzios/Buzios_3x3km_quick_validation",
     "status": "PASS",
     "metrics": {
       "sample_count": 204174,
@@ -79,7 +79,7 @@
     ]
   },
   "seal": {
-    "model_root": "outputs/quick_validation_npy/seal/SEAL_5x5km_quick_validation",
+    "model_root": "outputs/quick_validation/seal/SEAL_5x5km_quick_validation",
     "status": "PASS",
     "metrics": {
       "sample_count": 149328,
