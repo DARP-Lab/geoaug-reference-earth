@@ -25,8 +25,8 @@ from geoaug_reference.generator import _surface_geometry
 
 FIG = ROOT/'outputs'/'report_figures_pt'
 FIG.mkdir(parents=True, exist_ok=True)
-BROOT = ROOT/'outputs'/'quick_validation_npy'/'buzios'/'Buzios_3x3km_quick_validation'
-SROOT = ROOT/'outputs'/'quick_validation_npy'/'seal'/'SEAL_5x5km_quick_validation'
+BROOT = ROOT/'outputs'/'quick_validation'/'buzios'/'Buzios_3x3km_quick_validation'
+SROOT = ROOT/'outputs'/'quick_validation'/'seal'/'SEAL_5x5km_quick_validation'
 
 DEEPLAB = ROOT/'docs/assets/deeplab.png'
 IG = ROOT/'docs/assets/ig.png'
@@ -174,8 +174,8 @@ def table(rows, widths):
 
 def build():
     arch = architecture_figure(); surf = full_resolution_surfaces(); cross = crossplots(); seis = seismic_sections()
-    bv = json.loads((ROOT/'outputs/quick_validation_npy/buzios/validation.json').read_text())
-    sv = json.loads((ROOT/'outputs/quick_validation_npy/seal/validation.json').read_text())
+    bv = json.loads((ROOT/'outputs/quick_validation/buzios/validation.json').read_text())
+    sv = json.loads((ROOT/'outputs/quick_validation/seal/validation.json').read_text())
 
     styles = getSampleStyleSheet()
     title = ParagraphStyle('t', parent=styles['Title'], fontSize=20, leading=24, textColor=colors.HexColor('#17324D'), alignment=TA_CENTER)
@@ -215,7 +215,7 @@ def build():
 
     story += [
         Paragraph('1. Arquitetura e justificativa', h1),
-        Paragraph('A implementa uma sequência causal explícita: geologia regional e estratigrafia -> fácies e elementos deposicionais -> mineralogia + sistema poroso + porosidade + fluidos + diagênese/frame -> propriedades elásticas -> sísmica. O estado geológico/petrofísico é, portanto, a fonte única de verdade, e todas as propriedades elásticas e sísmicas a jusante são consequências desse estado.', body),
+        Paragraph('GeoAug Reference Earth implementa uma sequência causal explícita: geologia regional e estratigrafia -> fácies e elementos deposicionais -> mineralogia + sistema poroso + porosidade + fluidos + diagênese/frame -> propriedades elásticas -> sísmica. O estado geológico/petrofísico é, portanto, a fonte única de verdade, e todas as propriedades elásticas e sísmicas a jusante são consequências desse estado.', body),
         scaled(arch,16.4,7.2),
         Paragraph('Figura 1. Arquitetura causal. Modelos candidatos DEM e outros modelos de física de rochas operam sobre os inputs causais exportados e são comparados com um operador de verdade deliberadamente independente.', cap),
         Paragraph('Esse desenho impede que o benchmark se reduza a volumes aleatórios independentes. Por exemplo, dentro de fácies comparáveis, o aumento da porosidade reduz densidade e velocidade; o aumento de dolomita eleva a densidade da matriz carbonática; a cimentação enrijece o frame siliciclástico; e o gás reduz o módulo volumétrico efetivo do fluido.', body),
@@ -253,7 +253,7 @@ def build():
         Paragraph('4. Consistência física entre propriedades', h1),
         Paragraph('Os testes de validação rápida usam o mesmo motor causal dos modelos em resolução completa, mas com uma grade lateral reduzida para QA rápido. Os crossplots abaixo mostram as relações esperadas emergindo dos mesmos inputs causais.', body),
         scaled(cross,16.4,10.5),
-        Paragraph('Figura 3. Crossplots da validação rápida da. As cores indicam classes de fácies.', cap),
+        Paragraph('Figura 3. Crossplots da validação rápida do GeoAug Reference Earth. As cores indicam classes de fácies.', cap),
         PageBreak()]
 
     story += [
