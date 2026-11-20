@@ -1,0 +1,32 @@
+name: GeoAug v8 tests
+
+on:
+  push:
+    branches: [main, release-v1.1.0]
+    paths:
+      - "v8/**"
+      - ".github/workflows/qa-v8.yml"
+  pull_request:
+    paths:
+      - "v8/**"
+      - ".github/workflows/qa-v8.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  v8-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -r v8/requirements.txt
+      - name: Compile source
+        run: python -m compileall -q v8/src v8/scripts v8/tests
+      - name: Run v8 quick tests
+        working-directory: v8
+        run: python -m unittest discover -s tests -v

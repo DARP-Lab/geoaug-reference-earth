@@ -1,7 +1,7 @@
-# GeoAug Reference Earth v1.0.0
+# GeoAug Reference Earth v1.1.0 (private repository update)
 
-First **institutional delivery** of GeoAug Reference Earth to Petrobras under Cooperation Agreement No. 0050.0126254.24.9.
+This update adds the definitive GeoAug Benchmark v8 under `v8/` while retaining the v1.0.0 implementation and commands at their original repository paths.
 
-This private v1.0.0 delivery provides the regional synthetic reference Earths, generation and validation code, virtual-well workflows, quick-validation examples, user documentation, and Petrobras-delivery materials.
+The v8 source includes a continuous facies-membership generator, NPY and HDF5 backends, validation code, virtual-well extraction, tests, configuration files and compact scientific evidence. The supplied full-resolution validation reports pass 32/32 gates for Búzios and 27/27 for SEAL. Búzios real-log calibration uses 16,585 simultaneous samples from 11 wells; only derived statistics are included.
 
-It is not, by itself, a public open-source or open-data release.
+See [v8/README.md](v8/README.md) for commands and the private definitive package containing guides and large data. This is not a public software or data release.

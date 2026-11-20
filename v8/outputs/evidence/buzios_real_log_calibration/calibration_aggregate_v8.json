@@ -1,0 +1,15 @@
+{
+  "method": "Pearson correlations after simultaneous DT-DTS-RHOB plausibility QC; model sampled reproducibly without replacement",
+  "real_wells": {
+    "n": 16585,
+    "corr_rho_vp": 0.8436616956885127,
+    "corr_rho_vs": 0.8275109956015397,
+    "corr_vp_vs": 0.9220030879336804
+  },
+  "model_v8_full_resolution": {
+    "n": 300000,
+    "corr_rho_vp": 0.8573985015007903,
+    "corr_rho_vs": 0.8406705318212302,
+    "corr_vp_vs": 0.9130915082148793
+  }
+}

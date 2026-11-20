@@ -1,0 +1,142 @@
+{
+  "benchmark_version": "8",
+  "source_model": "outputs/quick_validation_npy/seal/SEAL_5x5km_v8_quick_validation",
+  "scenario": "seal",
+  "well_name": "SEAL_FINAL_COMPACT",
+  "requested_xy_m": [
+    400.0,
+    600.0
+  ],
+  "extracted_xy_m": [
+    400.0,
+    600.0
+  ],
+  "grid_indices": [
+    20,
+    30
+  ],
+  "lateral_offset_from_request_m": 0.0,
+  "top_depth_tvdss_m": 4374.662109375,
+  "base_depth_tvdss_m": 4609.859375,
+  "depth_sampling_m": 0.3000000000001819,
+  "reservoir_only": true,
+  "n_rows": 784,
+  "mode": "custom",
+  "csv_file": "quick_validation_seal_virtual_well.csv",
+  "variables": [
+    {
+      "column": "DEPTH_TVDSS_M",
+      "logical_path": "coordinates/z_tvdss_m",
+      "role": "coordinate",
+      "units": "m TVDSS"
+    },
+    {
+      "column": "TWT_S",
+      "logical_path": "mapping/twt_s",
+      "role": "coordinate",
+      "units": "s"
+    },
+    {
+      "column": "FACIES",
+      "logical_path": "geology/facies",
+      "role": "input",
+      "units": "class index"
+    },
+    {
+      "column": "ZONE",
+      "logical_path": "geology/zone",
+      "role": "input",
+      "units": "zone code"
+    },
+    {
+      "column": "PHI",
+      "logical_path": "pore_system/phi",
+      "role": "input",
+      "units": "fraction"
+    },
+    {
+      "column": "SG",
+      "logical_path": "fluids/Sg",
+      "role": "input",
+      "units": "fraction"
+    },
+    {
+      "column": "SO",
+      "logical_path": "fluids/So",
+      "role": "input",
+      "units": "fraction"
+    },
+    {
+      "column": "SW",
+      "logical_path": "fluids/Sw",
+      "role": "input",
+      "units": "fraction"
+    },
+    {
+      "column": "GMATRIX",
+      "logical_path": "rpm_inputs/Gmatrix",
+      "role": "input",
+      "units": "Pa"
+    },
+    {
+      "column": "KFLUID",
+      "logical_path": "rpm_inputs/Kfluid",
+      "role": "input",
+      "units": "Pa"
+    },
+    {
+      "column": "KMATRIX",
+      "logical_path": "rpm_inputs/Kmatrix",
+      "role": "input",
+      "units": "Pa"
+    },
+    {
+      "column": "RHO_FLUID",
+      "logical_path": "rpm_inputs/rho_fluid",
+      "role": "input",
+      "units": "kg/m3"
+    },
+    {
+      "column": "RHO_MATRIX",
+      "logical_path": "rpm_inputs/rho_matrix",
+      "role": "input",
+      "units": "kg/m3"
+    },
+    {
+      "column": "TRUE_GDRY",
+      "logical_path": "truth/Gdry",
+      "role": "truth",
+      "units": "Pa"
+    },
+    {
+      "column": "TRUE_KDRY",
+      "logical_path": "truth/Kdry",
+      "role": "truth",
+      "units": "Pa"
+    },
+    {
+      "column": "TRUE_KSAT",
+      "logical_path": "truth/Ksat",
+      "role": "truth",
+      "units": "Pa"
+    },
+    {
+      "column": "TRUE_VP",
+      "logical_path": "truth/Vp",
+      "role": "truth",
+      "units": "m/s"
+    },
+    {
+      "column": "TRUE_VS",
+      "logical_path": "truth/Vs",
+      "role": "truth",
+      "units": "m/s"
+    },
+    {
+      "column": "TRUE_RHO_SAT",
+      "logical_path": "truth/rho_sat",
+      "role": "truth",
+      "units": "kg/m3"
+    }
+  ]
+}

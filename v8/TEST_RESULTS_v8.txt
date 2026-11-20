@@ -1,0 +1,30 @@
+GeoAug Benchmark v8.0 definitive-release verification
+Date: 2026-11-16 America/Sao_Paulo
+
+Automated tests:
+  python -m unittest discover -s tests -v
+
+Result:
+  3 tests passed
+  - Buzios quick physical generation and multivariate validation
+  - SEAL quick physical generation and multivariate validation
+  - complete virtual-well extractor CLI
+
+Quick validation:
+  Buzios: PASS (32/32 gates)
+  SEAL: PASS (27/27 gates)
+
+Full-resolution validation:
+  Buzios 3 x 3 km: PASS (32/32 gates)
+  SEAL 5 x 5 km: PASS (27/27 gates)
+
+Buzios real-log calibration:
+  Reference: 16,585 simultaneous QC-valid DT-DTS-RHOB samples from 11 wells
+  Real logs:     corr(rho,Vp)=0.844; corr(rho,Vs)=0.828; corr(Vp,Vs)=0.922
+  v8 full model: corr(rho,Vp)=0.857; corr(rho,Vs)=0.841; corr(Vp,Vs)=0.913
+
+SEAL physical-tail correction:
+  Definitive dry-frame shear floor: Gdry >= 0.075 Gmatrix
+  Full-resolution minimum Vs: 510.8 m/s
+
+Both full-resolution scenarios include PS01-PS05 and FULL seismic products.

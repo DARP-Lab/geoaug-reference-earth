@@ -36,12 +36,8 @@ def main() -> None:
     files = []
     for path in tracked_files():
         rel = path.relative_to(ROOT).as_posix()
-        files.append({
-            "path": rel,
-            "size_bytes": path.stat().st_size,
-            "sha256": sha256(path),
-        })
-    payload = {"release_version": "1.0.0", "files": files}
+        files.append({"path": rel, "size_bytes": path.stat().st_size, "sha256": sha256(path)})
+    payload = {"release_version": (ROOT / "VERSION").read_text(encoding="utf-8").strip(), "files": files}
     MANIFEST.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"Wrote {MANIFEST} with {len(files)} tracked files.")
 

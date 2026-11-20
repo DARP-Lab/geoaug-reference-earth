@@ -1,0 +1,201 @@
+{
+  "model_root": "outputs/full_resolution_models/seal/SEAL_5x5km_v8",
+  "benchmark_version": "8.0",
+  "status": "PASS",
+  "metrics": {
+    "sample_count": 240384,
+    "mineral_closure_max_abs_error": 1.1920928955078125e-07,
+    "fluid_closure_max_abs_error": 1.1920928955078125e-07,
+    "pore_closure_max_abs_error": 1.1920928955078125e-07,
+    "aspect_ratio_order_fraction": 1.0,
+    "vp_min_m_s": 1524.853515625,
+    "vp_max_m_s": 4212.4501953125,
+    "vs_min_m_s": 510.7846984863281,
+    "rho_min_kg_m3": 2041.1297607421875,
+    "rho_max_kg_m3": 2599.16796875,
+    "density_mass_balance_max_abs_kg_m3": 0.0,
+    "vp_reconstruction_max_abs_m_s": 0.00048828125,
+    "vs_reconstruction_max_abs_m_s": 0.0,
+    "corr_phi_vp_global": -0.730334579505103,
+    "corr_phi_vs_global": -0.32890939754653725,
+    "corr_phi_rho_global": -0.9933882072824293,
+    "corr_vp_vs_global": 0.819430737134573,
+    "corr_vp_rho_global": 0.7853204426317727,
+    "corr_vs_rho_global": 0.40084394045120136,
+    "facies_sample_counts": {
+      "0": 26409,
+      "1": 38221,
+      "2": 26506,
+      "3": 37130,
+      "4": 112118
+    },
+    "median_within_facies_corr_phi_vp": -0.8984053086300446,
+    "max_within_facies_corr_phi_vp": -0.7499263006336326,
+    "median_within_facies_corr_phi_vs": -0.6254444349120201,
+    "max_within_facies_corr_phi_vs": -0.5405505476731983,
+    "median_within_facies_corr_phi_rho": -0.9961560044728069,
+    "max_within_facies_corr_phi_rho": -0.9872001865969143,
+    "nearest_centroid_facies_balanced_accuracy": 0.5492156486358556,
+    "median_facies_confidence": 0.5396946370601654,
+    "facies_transition_fraction_conf_lt_0_75": 0.7309804313099042,
+    "median_facies_entropy": 0.6978526711463928,
+    "phi_vp_occupied_components": 3,
+    "phi_vp_largest_component_fraction": 0.9976798143851509,
+    "phi_vp_occupied_bins": 862,
+    "phi_vs_occupied_components": 2,
+    "phi_vs_largest_component_fraction": 0.99712368168744,
+    "phi_vs_occupied_bins": 1043,
+    "phi_rho_occupied_components": 1,
+    "phi_rho_largest_component_fraction": 1.0,
+    "phi_rho_occupied_bins": 257,
+    "corr_cement_Kdry": 0.8405075913764771,
+    "corr_Sg_Kfluid": -0.519897408180743
+  },
+  "gates": [
+    {
+      "name": "mineral_closure",
+      "pass": true,
+      "value": 1.1920928955078125e-07
+    },
+    {
+      "name": "fluid_closure",
+      "pass": true,
+      "value": 1.1920928955078125e-07
+    },
+    {
+      "name": "pore_closure",
+      "pass": true,
+      "value": 1.1920928955078125e-07
+    },
+    {
+      "name": "aspect_ratio_order",
+      "pass": true,
+      "value": 1.0
+    },
+    {
+      "name": "velocity_physical",
+      "pass": true,
+      "value": [
+        1524.853515625,
+        4212.4501953125,
+        510.7846984863281
+      ]
+    },
+    {
+      "name": "density_physical",
+      "pass": true,
+      "value": [
+        2041.1297607421875,
+        2599.16796875
+      ]
+    },
+    {
+      "name": "mass_balance",
+      "pass": true,
+      "value": 0.0
+    },
+    {
+      "name": "elastic_reconstruction",
+      "pass": true,
+      "value": [
+        0.00048828125,
+        0.0
+      ]
+    },
+    {
+      "name": "global_phi_vp_trend",
+      "pass": true,
+      "value": -0.730334579505103
+    },
+    {
+      "name": "global_phi_vs_trend",
+      "pass": true,
+      "value": -0.32890939754653725
+    },
+    {
+      "name": "global_phi_rho_trend",
+      "pass": true,
+      "value": -0.9933882072824293
+    },
+    {
+      "name": "global_vp_vs_coherence",
+      "pass": true,
+      "value": 0.819430737134573
+    },
+    {
+      "name": "global_vp_rho_coherence",
+      "pass": true,
+      "value": 0.7853204426317727
+    },
+    {
+      "name": "global_vs_rho_coherence",
+      "pass": true,
+      "value": 0.40084394045120136
+    },
+    {
+      "name": "within_facies_phi_vp",
+      "pass": true,
+      "value": -0.7499263006336326
+    },
+    {
+      "name": "within_facies_phi_vs_median",
+      "pass": true,
+      "value": -0.6254444349120201
+    },
+    {
+      "name": "within_facies_phi_vs_no_positive_reversal",
+      "pass": true,
+      "value": -0.5405505476731983
+    },
+    {
+      "name": "within_facies_phi_rho",
+      "pass": true,
+      "value": -0.9872001865969143
+    },
+    {
+      "name": "facies_not_nearly_deterministic",
+      "pass": true,
+      "value": 0.5492156486358556
+    },
+    {
+      "name": "soft_facies_transition_support",
+      "pass": true,
+      "value": 0.7309804313099042
+    },
+    {
+      "name": "facies_entropy_nonzero",
+      "pass": true,
+      "value": 0.6978526711463928
+    },
+    {
+      "name": "phi_vp_connected_support",
+      "pass": true,
+      "value": 0.9976798143851509
+    },
+    {
+      "name": "phi_vs_connected_support",
+      "pass": true,
+      "value": 0.99712368168744
+    },
+    {
+      "name": "phi_rho_connected_support",
+      "pass": true,
+      "value": 1.0
+    },
+    {
+      "name": "cement_stiffening",
+      "pass": true,
+      "value": 0.8405075913764771
+    },
+    {
+      "name": "gas_softens_fluid",
+      "pass": true,
+      "value": -0.519897408180743
+    },
+    {
+      "name": "seismic_products",
+      "pass": true,
+      "value": true
+    }
+  ]
+}

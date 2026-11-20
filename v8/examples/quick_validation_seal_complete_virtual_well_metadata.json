@@ -1,0 +1,298 @@
+{
+  "benchmark_version": "8",
+  "source_model": "outputs/quick_validation_npy/seal/SEAL_5x5km_v8_quick_validation",
+  "scenario": "seal",
+  "well_name": "SEAL_FINAL",
+  "requested_xy_m": [
+    400.0,
+    600.0
+  ],
+  "extracted_xy_m": [
+    400.0,
+    600.0
+  ],
+  "grid_indices": [
+    20,
+    30
+  ],
+  "lateral_offset_from_request_m": 0.0,
+  "top_depth_tvdss_m": 4374.662109375,
+  "base_depth_tvdss_m": 4609.859375,
+  "depth_sampling_m": 0.3000000000001819,
+  "reservoir_only": true,
+  "n_rows": 784,
+  "mode": "complete",
+  "csv_file": "quick_validation_seal_complete_virtual_well.csv",
+  "variables": [
+    {
+      "column": "DEPTH_TVDSS_M",
+      "logical_path": "coordinates/z_tvdss_m",
+      "role": "coordinate",
+      "units": "m TVDSS"
+    },
+    {
+      "column": "TWT_S",
+      "logical_path": "mapping/twt_s",
+      "role": "coordinate",
+      "units": "s"
+    },
+    {
+      "column": "DEPOSITIONAL_ELEMENT",
+      "logical_path": "geology/depositional_element",
+      "role": "input",
+      "units": "class index"
+    },
+    {
+      "column": "FACIES",
+      "logical_path": "geology/facies",
+      "role": "input",
+      "units": "class index"
+    },
+    {
+      "column": "FACIES_CONFIDENCE",
+      "logical_path": "geology/facies_confidence",
+      "role": "diagnostic",
+      "units": "fraction"
+    },
+    {
+      "column": "FACIES_ENTROPY",
+      "logical_path": "geology/facies_entropy",
+      "role": "diagnostic",
+      "units": "nats"
+    },
+    {
+      "column": "ZONE",
+      "logical_path": "geology/zone",
+      "role": "input",
+      "units": "zone code"
+    },
+    {
+      "column": "CALCITE",
+      "logical_path": "mineralogy/calcite",
+      "role": "input",
+      "units": "fraction"
+    },
+    {
+      "column": "CLAY",
+      "logical_path": "mineralogy/clay",
+      "role": "input",
+      "units": "fraction"
+    },
+    {
+      "column": "QUARTZ",
+      "logical_path": "mineralogy/quartz",
+      "role": "input",
+      "units": "fraction"
+    },
+    {
+      "column": "ASPECT_RATIO_COMPLIANT",
+      "logical_path": "pore_system/aspect_ratio_compliant",
+      "role": "input",
+      "units": "dimensionless"
+    },
+    {
+      "column": "ASPECT_RATIO_REFERENCE",
+      "logical_path": "pore_system/aspect_ratio_reference",
+      "role": "input",
+      "units": "dimensionless"
+    },
+    {
+      "column": "ASPECT_RATIO_STIFF",
+      "logical_path": "pore_system/aspect_ratio_stiff",
+      "role": "input",
+      "units": "dimensionless"
+    },
+    {
+      "column": "CRITICAL_PHI",
+      "logical_path": "pore_system/critical_phi",
+      "role": "input",
+      "units": "fraction"
+    },
+    {
+      "column": "PHI",
+      "logical_path": "pore_system/phi",
+      "role": "input",
+      "units": "fraction"
+    },
+    {
+      "column": "PORE_COMPLIANT",
+      "logical_path": "pore_system/pore_compliant",
+      "role": "input",
+      "units": "fraction"
+    },
+    {
+      "column": "PORE_REFERENCE",
+      "logical_path": "pore_system/pore_reference",
+      "role": "input",
+      "units": "fraction"
+    },
+    {
+      "column": "PORE_STIFF",
+      "logical_path": "pore_system/pore_stiff",
+      "role": "input",
+      "units": "fraction"
+    },
+    {
+      "column": "SG",
+      "logical_path": "fluids/Sg",
+      "role": "input",
+      "units": "fraction"
+    },
+    {
+      "column": "SO",
+      "logical_path": "fluids/So",
+      "role": "input",
+      "units": "fraction"
+    },
+    {
+      "column": "SW",
+      "logical_path": "fluids/Sw",
+      "role": "input",
+      "units": "fraction"
+    },
+    {
+      "column": "GAS_PROBABILITY",
+      "logical_path": "fluids/gas_probability",
+      "role": "input",
+      "units": "fraction"
+    },
+    {
+      "column": "CEMENT_FRACTION",
+      "logical_path": "diagenesis/cement_fraction",
+      "role": "input",
+      "units": "fraction"
+    },
+    {
+      "column": "COMPACTION_INDEX",
+      "logical_path": "diagenesis/compaction_index",
+      "role": "input",
+      "units": "dimensionless"
+    },
+    {
+      "column": "STRESS_INDEX",
+      "logical_path": "diagenesis/stress_index",
+      "role": "input",
+      "units": "dimensionless"
+    },
+    {
+      "column": "GMATRIX",
+      "logical_path": "rpm_inputs/Gmatrix",
+      "role": "input",
+      "units": "Pa"
+    },
+    {
+      "column": "KFLUID",
+      "logical_path": "rpm_inputs/Kfluid",
+      "role": "input",
+      "units": "Pa"
+    },
+    {
+      "column": "KMATRIX",
+      "logical_path": "rpm_inputs/Kmatrix",
+      "role": "input",
+      "units": "Pa"
+    },
+    {
+      "column": "RHO_FLUID",
+      "logical_path": "rpm_inputs/rho_fluid",
+      "role": "input",
+      "units": "kg/m3"
+    },
+    {
+      "column": "RHO_MATRIX",
+      "logical_path": "rpm_inputs/rho_matrix",
+      "role": "input",
+      "units": "kg/m3"
+    },
+    {
+      "column": "TRUE_GDRY",
+      "logical_path": "truth/Gdry",
+      "role": "truth",
+      "units": "Pa"
+    },
+    {
+      "column": "TRUE_IP",
+      "logical_path": "truth/Ip",
+      "role": "derived",
+      "units": "kg/(m2 s)"
+    },
+    {
+      "column": "TRUE_IS",
+      "logical_path": "truth/Is",
+      "role": "derived",
+      "units": "kg/(m2 s)"
+    },
+    {
+      "column": "TRUE_KDRY",
+      "logical_path": "truth/Kdry",
+      "role": "truth",
+      "units": "Pa"
+    },
+    {
+      "column": "TRUE_KSAT",
+      "logical_path": "truth/Ksat",
+      "role": "truth",
+      "units": "Pa"
+    },
+    {
+      "column": "TRUE_VP",
+      "logical_path": "truth/Vp",
+      "role": "truth",
+      "units": "m/s"
+    },
+    {
+      "column": "TRUE_VPVS",
+      "logical_path": "truth/VpVs",
+      "role": "derived",
+      "units": "dimensionless"
+    },
+    {
+      "column": "TRUE_VS",
+      "logical_path": "truth/Vs",
+      "role": "truth",
+      "units": "m/s"
+    },
+    {
+      "column": "TRUE_RHO_SAT",
+      "logical_path": "truth/rho_sat",
+      "role": "truth",
+      "units": "kg/m3"
+    },
+    {
+      "column": "SEIS_FULL",
+      "logical_path": "seismic/depth_aligned/FULL",
+      "role": "derived observation",
+      "units": "relative amplitude"
+    },
+    {
+      "column": "SEIS_PS01",
+      "logical_path": "seismic/depth_aligned/PS01",
+      "role": "derived observation",
+      "units": "relative amplitude"
+    },
+    {
+      "column": "SEIS_PS02",
+      "logical_path": "seismic/depth_aligned/PS02",
+      "role": "derived observation",
+      "units": "relative amplitude"
+    },
+    {
+      "column": "SEIS_PS03",
+      "logical_path": "seismic/depth_aligned/PS03",
+      "role": "derived observation",
+      "units": "relative amplitude"
+    },
+    {
+      "column": "SEIS_PS04",
+      "logical_path": "seismic/depth_aligned/PS04",
+      "role": "derived observation",
+      "units": "relative amplitude"
+    },
+    {
+      "column": "SEIS_PS05",
+      "logical_path": "seismic/depth_aligned/PS05",
+      "role": "derived observation",
+      "units": "relative amplitude"
+    }
+  ]
+}
