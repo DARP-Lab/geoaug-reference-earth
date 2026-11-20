@@ -1,6 +1,11 @@
 {
-  "release_version": "1.0.0",
+  "release_version": "1.1.0",
   "files": [
+    {
+      "path": ".github/workflows/qa-v8.yml",
+      "size_bytes": 738,
+      "sha256": "e8deb09fd411849ee8a0f51a85adc209d4be65e24c843487f1081994ef5904a9"
+    },
     {
       "path": ".github/workflows/qa.yml",
       "size_bytes": 1710,
@@ -23,8 +28,8 @@
     },
     {
       "path": "CITATION.cff",
-      "size_bytes": 758,
-      "sha256": "b7b050a1b3dd22663d48c962385528912cb490d38c4ff03c69d3760a22d427fc"
+      "size_bytes": 836,
+      "sha256": "f966c031663d183a1d5912f86f2745cc75d1e79830c7c21064c3d8ff77f21185"
     },
     {
       "path": "ESCOPO_E_DISTRIBUICAO.txt",
@@ -43,13 +48,13 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 7779,
-      "sha256": "8cc4e102d8ad84e2d1e241147784b57c5f67d50eaa059a61380483605c6cea67"
+      "size_bytes": 2102,
+      "sha256": "6b95f51fc991afe26fc3fdcb9dfaedcd6bb276672b50f745c34c156ca573d8e3"
     },
     {
       "path": "RELEASE_NOTES.md",
-      "size_bytes": 439,
-      "sha256": "0e6b3292ccce5ab830ed948c249a5b5f996250174bbbb2e48bee7dc28341e4b1"
+      "size_bytes": 782,
+      "sha256": "778b7b2270bcbddd57313896af8e81a6d09213fee8cb38aae6b38534fb59a2b9"
     },
     {
       "path": "REPOSITORY_PREPARATION_CHECKLIST.md",
@@ -59,7 +64,7 @@
     {
       "path": "VERSION",
       "size_bytes": 6,
-      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+      "sha256": "1575e1af4a95f12f70b4ee6a6adce8160953d93ea17dc2611b90883ccc3ad3b8"
     },
     {
       "path": "configs/buzios_3x3km.json",
@@ -122,6 +127,11 @@
       "sha256": "521b61814b303a2dc1f99657c4f2d44d3589371f4c6c50e4bc010a4a78496b1b"
     },
     {
+      "path": "docs/README_v1.0.0.md",
+      "size_bytes": 7779,
+      "sha256": "8cc4e102d8ad84e2d1e241147784b57c5f67d50eaa059a61380483605c6cea67"
+    },
+    {
       "path": "docs/REPRODUCIBILITY.md",
       "size_bytes": 1404,
       "sha256": "87fe9200291822879423b4052ab2b2bd4438cf32f280bff0d671c03b919dc408"
@@ -133,13 +143,13 @@
     },
     {
       "path": "docs/User_Guide_EN.pdf",
-      "size_bytes": 1330123,
-      "sha256": "9cb4aa193357ba07c37516e031a51c74cae8238fe818102f624f2aff13df4296"
+      "size_bytes": 1330129,
+      "sha256": "15e9c8d0177f38b8f9651b78b0ed68c0d288ad9e67d1b8eed3cc7c2d222bb9a8"
     },
     {
       "path": "docs/User_Guide_PT.pdf",
-      "size_bytes": 1341567,
-      "sha256": "89eab0c149acc906346e6a55460692d52d5f3d5b295434c54b5a89bc12ceed68"
+      "size_bytes": 1341563,
+      "sha256": "90b1ec6829cedf94e31a8afeeaae83501f4233ee10241b26d33a7fa1bb5768a3"
     },
     {
       "path": "docs/VALIDATION_RULES.md",
@@ -304,7 +314,7 @@
     {
       "path": "scripts/update_checksums.py",
       "size_bytes": 1427,
-      "sha256": "4030afb82192d4425a40dd4c68b46178b4db7bcefe395c506e7ac6d2e73c899f"
+      "sha256": "d5aa450d57ef5ec5906c58c8c050c179da01a68a6d5ca7fb845ddd45e2ea5712"
     },
     {
       "path": "scripts/validate_models.py",
@@ -375,6 +385,281 @@
       "path": "tests/test_virtual_well_extractor.py",
       "size_bytes": 2723,
       "sha256": "b01636bfa22f35166bff097197fad13d904c03f59477e69dfb8902841981dabf"
+    },
+    {
+      "path": "v8/README.md",
+      "size_bytes": 8195,
+      "sha256": "f61bcf0b11e1737c4c76f5ea8572b36a6fc5999e885704142c199c04db07fd47"
+    },
+    {
+      "path": "v8/README_FIRST.txt",
+      "size_bytes": 756,
+      "sha256": "4c49f3f385436037e48747a86ced128a35ef9abee6c4f4fd3842e3bbc5dd27c3"
+    },
+    {
+      "path": "v8/RELEASE_NOTES_v8.md",
+      "size_bytes": 2122,
+      "sha256": "ff2ee281582e21355842e45783314ce9a8a315ffdddd6f90140063c4c7c1c746"
+    },
+    {
+      "path": "v8/TEST_RESULTS_v8.txt",
+      "size_bytes": 984,
+      "sha256": "6a4adc0b2f3a36a9e688ecaad0bb55a4c492342210c6f3929e033d95fbd831f3"
+    },
+    {
+      "path": "v8/configs/buzios_3x3km.json",
+      "size_bytes": 863,
+      "sha256": "8b7e1186c8f755f69aaa8652650550f6e4d57cbf79e5545da678b7a5fb4fc35f"
+    },
+    {
+      "path": "v8/configs/seal_5x5km.json",
+      "size_bytes": 874,
+      "sha256": "fe79732eab3c888ee3f0c99a815a1c713715e449a1615592856bed8b0c22f83a"
+    },
+    {
+      "path": "v8/docs/ARCHITECTURE.md",
+      "size_bytes": 2222,
+      "sha256": "6d004e33c170652bf3ff0f90dcb02d67ac75fc55d9a201afe73cefcff947b7be"
+    },
+    {
+      "path": "v8/docs/DATA_DICTIONARY.md",
+      "size_bytes": 3211,
+      "sha256": "b7be6198d3ebb435bd4834046fcf4a9331e631c22ddc0cbd6987c73d4640b62d"
+    },
+    {
+      "path": "v8/docs/FOLDER_STRUCTURE.md",
+      "size_bytes": 3710,
+      "sha256": "3720190af3ad8a7b8801e4d19e12df75ff91a1b97df72217a641df59b13336a6"
+    },
+    {
+      "path": "v8/docs/GUIA_1P_EXTRACAO_POCOS_VIRTUAIS.md",
+      "size_bytes": 2124,
+      "sha256": "5736fcf8b843572565a9113d0aac62083bbde57a3f85e624cc7d086705fb7eea"
+    },
+    {
+      "path": "v8/docs/MODEL_LIMITATIONS.md",
+      "size_bytes": 1407,
+      "sha256": "21d2ac5f8f16d84debecf0f8ce2b5dcf6fb9e3db2c28c6d6dcb37dc77bf5c8e6"
+    },
+    {
+      "path": "v8/docs/REPRODUCIBILITY.md",
+      "size_bytes": 2251,
+      "sha256": "fc3ade4e80dcff60ae6839a684cb39dc575228a351521d04920597e23e5753f1"
+    },
+    {
+      "path": "v8/docs/RPM_INPUTS.md",
+      "size_bytes": 3073,
+      "sha256": "ef7d42e08a5face14e2029ae327158c165f63849b33e25e14e8815f2250cba94"
+    },
+    {
+      "path": "v8/docs/VALIDATION_RULES.md",
+      "size_bytes": 3654,
+      "sha256": "4ca02e5f8ff8e9cb8d841fed0f9dfeecf8c86cf36217c2998a3d3f75cc271e73"
+    },
+    {
+      "path": "v8/examples/inspect_model.py",
+      "size_bytes": 294,
+      "sha256": "6a95547decfd97a3fc166611feb1bf38d968802298c8b4fce7d45de4e3fcbbde"
+    },
+    {
+      "path": "v8/examples/load_rpm_inputs.py",
+      "size_bytes": 1557,
+      "sha256": "06eb22957fcea1d7f1e6b07419bd7f9635e71874f81b5dd204df17bfce6bf25b"
+    },
+    {
+      "path": "v8/examples/quick_validation_buzios_complete_virtual_well_metadata.json",
+      "size_bytes": 7307,
+      "sha256": "21085b9e536550bc9c40b3e1ba90c07b83681f13f913197a9bfe52b07a36f091"
+    },
+    {
+      "path": "v8/examples/quick_validation_buzios_virtual_well_metadata.json",
+      "size_bytes": 3012,
+      "sha256": "b736b4d9edcd1a8e90c4b5a8cd67b130dbcf95b75ae2b70d7aa00c83fb0a5c35"
+    },
+    {
+      "path": "v8/examples/quick_validation_seal_complete_virtual_well_metadata.json",
+      "size_bytes": 6915,
+      "sha256": "614b29ef49a9891647c5e736ead9798d733e343962e6206bf18b672fd5cef2aa"
+    },
+    {
+      "path": "v8/examples/quick_validation_seal_virtual_well_metadata.json",
+      "size_bytes": 2997,
+      "sha256": "85e1a71e1b84fae90a8386fc8bef6cca3be0d3efd934736045357d016d565926"
+    },
+    {
+      "path": "v8/examples/virtual_well_locations.csv",
+      "size_bytes": 48,
+      "sha256": "dd98b25943629047764067677c7a8f9c490bcb09b992fa241aac285d8ccdd32f"
+    },
+    {
+      "path": "v8/outputs/V8_QUICK_VALIDATION_SUMMARY.json",
+      "size_bytes": 26045,
+      "sha256": "8410182536c23afd10103633a55b969de99ee5d2b0ad300a2c89abae1a9380d9"
+    },
+    {
+      "path": "v8/outputs/evidence/buzios_real_log_calibration/calibration_aggregate_v8.json",
+      "size_bytes": 457,
+      "sha256": "7963c608f1c92816e02eaf345bc58cc6a33870b6d40339a5a2c37fe88ba40cc4"
+    },
+    {
+      "path": "v8/outputs/full_resolution_models/buzios/validation_v8_full.json",
+      "size_bytes": 6055,
+      "sha256": "2ec3978abfc9cae65c0fad16b1200308cc6722d6bd2e65e80dc9757b466fe051"
+    },
+    {
+      "path": "v8/outputs/full_resolution_models/seal/validation_v8_full.json",
+      "size_bytes": 5148,
+      "sha256": "bae08238c7c71ad965fcfc40f9dbb0e417faa8e134cd74568d67d7556e91dff3"
+    },
+    {
+      "path": "v8/requirements.txt",
+      "size_bytes": 78,
+      "sha256": "d1c51730cae4dd5b7e802b8b3191c5f5a050d3c7f8d4346913671b5fbb89b5cf"
+    },
+    {
+      "path": "v8/run_v8_full_models.bat",
+      "size_bytes": 446,
+      "sha256": "7275a33dc301da4afa6fafcbbbe30755f92ce70ca0bd80c1b88607d1b1e040a5"
+    },
+    {
+      "path": "v8/run_v8_full_models.sh",
+      "size_bytes": 445,
+      "sha256": "68819162cbc84434f9be37e60fef3149292f9ed2d542b1a4e8b61ae0f01cd642"
+    },
+    {
+      "path": "v8/schemas/variable_catalog.json",
+      "size_bytes": 4421,
+      "sha256": "61061cfa493aae4cc4cf95befd0a0f131c7976f3567a5da2da42859184ed6357"
+    },
+    {
+      "path": "v8/scripts/build_v8_manifest.py",
+      "size_bytes": 4439,
+      "sha256": "e613d524d189c4c2bf1e932fb335282c05452df30feeb0b696023332e58de311"
+    },
+    {
+      "path": "v8/scripts/compare_buzios_real_logs.py",
+      "size_bytes": 7056,
+      "sha256": "9cc642ea36c2ed13558ccd07b036708b516254489a389e79f2859f5539ef5d92"
+    },
+    {
+      "path": "v8/scripts/export_npy.py",
+      "size_bytes": 624,
+      "sha256": "6ff4338468ac617c94a1b3f9fb8776d5c31776caed2f2819145e77973e74a302"
+    },
+    {
+      "path": "v8/scripts/extract_virtual_wells_npy.py",
+      "size_bytes": 14463,
+      "sha256": "2f93d1f151e6f27b05bf48d90d4159fec6587a1d1a2ef8d54d259c104abb2d7e"
+    },
+    {
+      "path": "v8/scripts/extract_virtual_wells_v8.py",
+      "size_bytes": 1442,
+      "sha256": "81147aac2eec583aa6494d698e4a9c939f08b8409b8917062f45920ad09fd478"
+    },
+    {
+      "path": "v8/scripts/make_report_v8.py",
+      "size_bytes": 19258,
+      "sha256": "21c4d75bb7fa7532f71ed517546a6ed2789578b2b4bfeff47dbb05137674d04f"
+    },
+    {
+      "path": "v8/scripts/make_report_v8_pt.py",
+      "size_bytes": 22184,
+      "sha256": "a56c6dc7e881bf8974591371e021c0c8c4dfb64f9191037eb363f0095b681d7f"
+    },
+    {
+      "path": "v8/scripts/make_virtual_well_guide.py",
+      "size_bytes": 6342,
+      "sha256": "51222838c3dbcf971a5fc3b8472360cccca8da915df7399aa6aafe8dc3bfd9c0"
+    },
+    {
+      "path": "v8/scripts/recompute_seal_elastic_after_shear_floor.py",
+      "size_bytes": 1927,
+      "sha256": "6563677c8b067d1f9eb2e285e51e421f76d78a680c8a4233959ac0c14ab58c43"
+    },
+    {
+      "path": "v8/scripts/run_v8_npy.py",
+      "size_bytes": 1442,
+      "sha256": "2eb22112826b3b7c00f0bf6cd4e7eba8c0d51590cc1b15df71fdb86602c53937"
+    },
+    {
+      "path": "v8/scripts/run_v8_regional.py",
+      "size_bytes": 2488,
+      "sha256": "a8adb02bc8d71c2b79bfcd5bc1927279e0fa9f4d1db6ff6c76c14409eb8adedd"
+    },
+    {
+      "path": "v8/scripts/validate_v8.py",
+      "size_bytes": 521,
+      "sha256": "e12451f27cc3ca1e28c000f8b334f38cd4c6c0477b5507691f7c185f23c13804"
+    },
+    {
+      "path": "v8/scripts/validate_v8_npy.py",
+      "size_bytes": 483,
+      "sha256": "ff05ccb5ddbfdeacf2d54b5ed26299a56e2a5bb356608f9fb847da03ae9ae022"
+    },
+    {
+      "path": "v8/src/geoaug_v8/__init__.py",
+      "size_bytes": 108,
+      "sha256": "7c3a2dc87187acac12337bfaee07f5ed7cda6150691e1f3061d0a964c82c8a90"
+    },
+    {
+      "path": "v8/src/geoaug_v8/config.py",
+      "size_bytes": 1522,
+      "sha256": "34c60523393173dac96683b881c48c1105acead99d43e43578dcb1c45caa67a1"
+    },
+    {
+      "path": "v8/src/geoaug_v8/constants.py",
+      "size_bytes": 1191,
+      "sha256": "850d4410ce62c6dabc662a0651a1cbb6a7d91982d7720877b98e1a49f45f300e"
+    },
+    {
+      "path": "v8/src/geoaug_v8/fields.py",
+      "size_bytes": 3222,
+      "sha256": "d42c4c87cb8ae2f02b596a30e05e838fcfe20dd2ca778cdd9ed2bebfaec2561a"
+    },
+    {
+      "path": "v8/src/geoaug_v8/generator.py",
+      "size_bytes": 28280,
+      "sha256": "dd32f2bb1154ffd7b7fa1f2608d6fa2552819b795e4c89d886ffb51b5ffe3189"
+    },
+    {
+      "path": "v8/src/geoaug_v8/npy_backend.py",
+      "size_bytes": 11686,
+      "sha256": "b7dcd82a4caf8ce400c69412122d64abd2292aebbe6c5c410a50763f948c3062"
+    },
+    {
+      "path": "v8/src/geoaug_v8/physics.py",
+      "size_bytes": 7619,
+      "sha256": "60669b3c23eabecdedbfdf3a92be0c1d95fc1215600538bbbd8e41c8ee2ba542"
+    },
+    {
+      "path": "v8/src/geoaug_v8/seismic.py",
+      "size_bytes": 13130,
+      "sha256": "e49ede894ae7a77943e75fc3775df9d8d544d621d9f012eb67bc00de9b80a200"
+    },
+    {
+      "path": "v8/src/geoaug_v8/validation.py",
+      "size_bytes": 7165,
+      "sha256": "bffbc8bba379c6b13c376b6ce41df465c3b27de8169a06a9bf40fa442e4f1078"
+    },
+    {
+      "path": "v8/src/geoaug_v8/validation_core.py",
+      "size_bytes": 7964,
+      "sha256": "3da09e70ac75183ff8c1b13a061e49f9051cbcf8ba3efeacf40c8a165f628adf"
+    },
+    {
+      "path": "v8/src/geoaug_v8/validation_npy.py",
+      "size_bytes": 8293,
+      "sha256": "47dfe07cc0e040d8715633843cb80e1b32ff7e2841ad1337a3805c3a5d359e9a"
+    },
+    {
+      "path": "v8/tests/test_v8_quick_validation.py",
+      "size_bytes": 1554,
+      "sha256": "f17898ff5f5753c9c23794e4b66f521142ecaa7e283be473ce828422c85f3da6"
+    },
+    {
+      "path": "v8/tests/test_v8_virtual_well_extractor.py",
+      "size_bytes": 3313,
+      "sha256": "128dad74df7e5493d39e1f7908f25d4fdc47fd23d8bd464e732173311a4e0855"
     }
   ]
 }
