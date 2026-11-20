@@ -128,8 +128,8 @@
     },
     {
       "path": "docs/README_v1.0.0.md",
-      "size_bytes": 7779,
-      "sha256": "8cc4e102d8ad84e2d1e241147784b57c5f67d50eaa059a61380483605c6cea67"
+      "size_bytes": 7709,
+      "sha256": "b848dc4137889c95f206a40c0e8316a0f4ad3ca3c1b42022ac8bc28b99aaa180"
     },
     {
       "path": "docs/REPRODUCIBILITY.md",
@@ -143,13 +143,13 @@
     },
     {
       "path": "docs/User_Guide_EN.pdf",
-      "size_bytes": 1330129,
-      "sha256": "15e9c8d0177f38b8f9651b78b0ed68c0d288ad9e67d1b8eed3cc7c2d222bb9a8"
+      "size_bytes": 1330113,
+      "sha256": "a0ce474488de77333a62223209aff699f22facffb368d2b143520381366da76a"
     },
     {
       "path": "docs/User_Guide_PT.pdf",
-      "size_bytes": 1341563,
-      "sha256": "90b1ec6829cedf94e31a8afeeaae83501f4233ee10241b26d33a7fa1bb5768a3"
+      "size_bytes": 1341587,
+      "sha256": "2a6a5d1cd2f973fbc21e58b6d4f3694e77d23932a226e9a51dbd460412e337b5"
     },
     {
       "path": "docs/VALIDATION_RULES.md",
