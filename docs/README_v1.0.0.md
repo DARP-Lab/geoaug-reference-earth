@@ -45,27 +45,27 @@ The figures below are **reduced-grid quick-validation examples** generated with 
 
 ### Búzios — porosity section
 
-![Búzios porosity section](docs/figures/buzios_vertical_phi.png)
+![Búzios porosity section](figures/buzios_vertical_phi.png)
 
 ### SEAL — porosity section
 
-![SEAL porosity section](docs/figures/seal_vertical_phi.png)
+![SEAL porosity section](figures/seal_vertical_phi.png)
 
 ### Búzios — 3-D orthogonal porosity slices
 
-![Búzios 3D porosity](docs/figures/buzios_3d_phi_slices.png)
+![Búzios 3D porosity](figures/buzios_3d_phi_slices.png)
 
 ### SEAL — 3-D orthogonal porosity slices
 
-![SEAL 3D porosity](docs/figures/seal_3d_phi_slices.png)
+![SEAL 3D porosity](figures/seal_3d_phi_slices.png)
 
 ### FULL-stack seismic examples
 
-![Búzios full stack](docs/figures/buzios_vertical_full_stack.png)
+![Búzios full stack](figures/buzios_vertical_full_stack.png)
 
-![SEAL full stack](docs/figures/seal_vertical_full_stack.png)
+![SEAL full stack](figures/seal_vertical_full_stack.png)
 
-Additional facies and Vp sections are available in [`docs/figures/`](docs/figures/).
+Additional facies and Vp sections are available in [`docs/figures/`](figures/).
 
 ## Repository structure
 
@@ -161,7 +161,7 @@ python scripts/extract_virtual_wells_npy.py \
   --output wells/BUZ_W01.csv
 ```
 
-See [`docs/GUIA_1P_EXTRACAO_POCOS_VIRTUAIS.pdf`](docs/GUIA_1P_EXTRACAO_POCOS_VIRTUAIS.pdf).
+See [`docs/GUIA_1P_EXTRACAO_POCOS_VIRTUAIS.pdf`](GUIA_1P_EXTRACAO_POCOS_VIRTUAIS.pdf).
 
 ## What is ground truth?
 
@@ -197,19 +197,19 @@ These are **optional experimental layers**. They are not required to construct t
 
 ## QA status
 
-The institutional v1.0.0 delivery has passed deterministic reduced-grid end-to-end QA for both Búzios and SEAL, including NPY and HDF5 validation, seismic generation and virtual-well extraction. See the [technical QA report](QA_REPORT.md) for the tested scope and limitations.
+The institutional v1.0.0 delivery has passed deterministic reduced-grid end-to-end QA for both Búzios and SEAL, including NPY and HDF5 validation, seismic generation and virtual-well extraction. See the [technical QA report](../QA_REPORT.md) for the tested scope and limitations.
 
 ## Documentation
 
-- [English Design and User Guide](docs/User_Guide_EN.pdf)
-- [Guia de Projeto e Usuário — Português](docs/User_Guide_PT.pdf)
-- [Architecture](docs/ARCHITECTURE.md)
-- [Data dictionary](docs/DATA_DICTIONARY.md)
-- [RPM / DEM inputs](docs/RPM_INPUTS.md)
-- [Validation rules](docs/VALIDATION_RULES.md)
-- [Reproducibility](docs/REPRODUCIBILITY.md)
-- [Model limitations](docs/MODEL_LIMITATIONS.md)
-- [Technical QA report](QA_REPORT.md)
+- [English Design and User Guide](User_Guide_EN.pdf)
+- [Guia de Projeto e Usuário — Português](User_Guide_PT.pdf)
+- [Architecture](ARCHITECTURE.md)
+- [Data dictionary](DATA_DICTIONARY.md)
+- [RPM / DEM inputs](RPM_INPUTS.md)
+- [Validation rules](VALIDATION_RULES.md)
+- [Reproducibility](REPRODUCIBILITY.md)
+- [Model limitations](MODEL_LIMITATIONS.md)
+- [Technical QA report](../QA_REPORT.md)
 
 ## Dataset distribution
 
@@ -219,11 +219,11 @@ The full-resolution volumes are multi-gigabyte and should **not** be committed t
 - **Zenodo:** immutable release archive and DOI, including selected datasets or dataset manifests;
 - **large full-resolution volumes:** Zenodo record when size permits, or an institutional/project data repository linked from the DOI record.
 
-See [`data/README.md`](data/README.md) and [`docs/GITHUB_ZENODO_RELEASE_PLAN.md`](docs/GITHUB_ZENODO_RELEASE_PLAN.md).
+See [`data/README.md`](../data/README.md) and [`docs/GITHUB_ZENODO_RELEASE_PLAN.md`](GITHUB_ZENODO_RELEASE_PLAN.md).
 
 ## Citation
 
-A draft citation file is provided in [`CITATION.cff`](CITATION.cff).
+A draft citation file is provided in [`CITATION.cff`](../CITATION.cff).
 
 ## Institutional delivery, access and release status
 
@@ -231,7 +231,7 @@ This repository is the **private institutional v1.0.0 delivery** prepared for Pe
 
 **No public reuse license is asserted here.** Licensing, authorship, dataset terms and any later public GitHub/Zenodo release must be confirmed separately.
 
-See [`LICENSE_STATUS.md`](LICENSE_STATUS.md).
+See [`LICENSE_STATUS.md`](../LICENSE_STATUS.md).
 
 ## Acknowledgment
 
