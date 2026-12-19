@@ -8,6 +8,10 @@
 - ORCIDs and citation formats: [AUTHORS.md](../AUTHORS.md), [CITATION.cff](../CITATION.cff), and [CITATION.bib](../CITATION.bib).
 - Baseline repository commit inspected: `4172f3299aba12eb94b58a1ed4fe8e5c490856cb`.
 
+## Reserved archival record
+
+The GitHub repository is public. Zenodo draft [25427730](https://zenodo.org/uploads/25427730) has explicitly reserved version DOI **10.5281/zenodo.25427730** for GeoAug Reference Earth **1.1.0**, containing GeoAug Benchmark **v8**. The publication date prepared for this record is **2026-12-19**. The DOI remains reserved until publication is confirmed; reservation does not establish that the DOI already resolves.
+
 ## Initial public deposit
 
 The proposed first deposit is a source-code package, with configuration files, documentation, compact validation evidence and tools to extract virtual wells. It includes the self-contained `v8/` implementation, citation and authorship files, acknowledgments, release notes and the adopted license texts.
@@ -29,7 +33,7 @@ GeoAug Reference Earth v1.1.0 provides the GeoAug Benchmark v8 generators, confi
 
 Acknowledgment: supported by Petrobras under Cooperation Agreement No. 0050.0126254.24.9, within the project Data Augmentation Vinculado a Modelos de Física de Rochas, at DeepLab, Institute of Geosciences, Unicamp.
 
-The [Zenodo metadata draft](publication/zenodo-metadata.json) is a preparation file, not an uploaded or published record. Its license is selected; its publication date must match the actual publication date. No DOI is invented or asserted.
+The [Zenodo metadata draft](publication/zenodo-metadata.json) records the reserved DOI 10.5281/zenodo.25427730 and the publication date 2026-12-19. It is a preparation file and is not evidence that the Zenodo record has been published.
 
 ## Verification completed for this preparation
 
@@ -45,11 +49,11 @@ The [Zenodo metadata draft](publication/zenodo-metadata.json) is a preparation f
 2. Build and verify the source archive and its checksums from the reviewed commit.
 3. Publish the intended source package through an approved public repository or a Zenodo software record, preserving the exact version identifier.
 4. For GitHub–Zenodo integration, enable the repository in Zenodo before creating the intended tagged release. A repository visibility change exposes repository history as well as the current tree, so the public source package and the scope of a public repository are separate choices.
-5. Add the assigned version DOI to the citation metadata and README, and use that DOI in Maike's paper. A reserved DOI becomes publicly resolvable when its record is published.
+5. After publishing Zenodo record 25427730, verify the version DOI 10.5281/zenodo.25427730 and its landing page, update this preparation status, and use that DOI in Maike's paper.
 
-## Citation before DOI assignment
+## Version citation
 
-Leite, E. P.; Marchezi, J. P.; dos Santos, M. A. F. *GeoAug Reference Earth*, version 1.1.0 (GeoAug Benchmark v8). 2026. Research software. https://github.com/DARP-Lab/geoaug-reference-earth
+Leite, E. P.; Marchezi, J. P.; dos Santos, M. A. F. *GeoAug Reference Earth*, version 1.1.0 (GeoAug Benchmark v8). 2026. Research software. https://doi.org/10.5281/zenodo.25427730
 
-The public citation should use the version DOI when available.
+The citation metadata and source archive include this explicitly reserved version DOI. Publication of the Zenodo record is still to be confirmed.
 

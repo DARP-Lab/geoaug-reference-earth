@@ -1,5 +1,9 @@
 # GeoAug Benchmark v8.0 — definitive release
 
+Software package: **GeoAug Reference Earth 1.1.0**. Benchmark implementation: **GeoAug Benchmark v8**.
+
+Version DOI: [10.5281/zenodo.25427730](https://doi.org/10.5281/zenodo.25427730). Publication date: 2026-12-19.
+
 ## Purpose
 
 v8 corrects the artificial facies islands identified in the v7 porosity-velocity-density crossplots and makes preservation of the joint porosity, Vp, Vs and density structure an explicit release requirement.

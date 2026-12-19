@@ -4,7 +4,8 @@ message: "If you use GeoAug Reference Earth or GeoAug Benchmark v8, please cite 
 type: software
 license: BSD-3-Clause
 version: "1.1.0"
-date-released: "2026-11-20"
+date-released: "2026-12-19"
+doi: "10.5281/zenodo.25427730"
 authors:
   - family-names: "Leite"
     given-names: "Emilson Pereira"
@@ -19,7 +20,7 @@ authors:
     affiliation: "Institute of Geosciences, University of Campinas (UNICAMP)"
     orcid: "https://orcid.org/0000-0001-8735-0617"
 repository-code: "https://github.com/DARP-Lab/geoaug-reference-earth"
-url: "https://github.com/DARP-Lab/geoaug-reference-earth"
+url: "https://doi.org/10.5281/zenodo.25427730"
 abstract: >-
   GeoAug Reference Earth v1.1.0 provides the GeoAug Benchmark v8 generators, configurations, validation evidence, and virtual-well extraction tools for two synthetic reservoir scenarios: a Búzios carbonate analogue and a deep-water siliciclastic analogue of the Sergipe–Alagoas Basin. Regional geology and stratigraphy control facies membership, mineralogy, porosity, fluids, and diagenetic properties. Constitutive operators distinct from differential effective medium models generate the elastic reference volumes. Exact Zoeppritz forward modelling produces five angle stacks and a full stack. Virtual wells combine geological, petrophysical, elastic, and seismic information with sampling and unit metadata. The software supports controlled evaluation of data augmentation and inversion and reproducible generation of regional arrays. It includes aggregate calibration statistics and excludes raw field logs.
 keywords:

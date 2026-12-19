@@ -1,5 +1,9 @@
 # GeoAug Benchmark v8
 
+Software package: **GeoAug Reference Earth 1.1.0**. Benchmark implementation: **GeoAug Benchmark v8**.
+
+Version DOI: [10.5281/zenodo.25427730](https://doi.org/10.5281/zenodo.25427730). Publication date: 2026-12-19.
+
 ## Integrated regional 3D geological-geophysical benchmark
 
 Version 8 is the definitive benchmark architecture for the Petrobras Data Augmentation project. It corrects the artificial facies islands diagnosed in v7, adds multivariate validation of porosity, Vp, Vs and density, and was calibrated against simultaneous DT-DTS-RHOB data from 11 Búzios wells. This directory is self-contained for source generation and quick tests; the large regional arrays and PDF guides are supplied separately to the project team.

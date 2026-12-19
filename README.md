@@ -6,7 +6,7 @@ Synthetic geological and geophysical benchmarks for the Petrobras Data Augmentat
 
 ## How to cite
 
-Leite, E. P.; Marchezi, J. P.; dos Santos, M. A. F. *GeoAug Reference Earth*, version 1.1.0 (GeoAug Benchmark v8). 2026. Research software. https://github.com/DARP-Lab/geoaug-reference-earth
+Leite, E. P.; Marchezi, J. P.; dos Santos, M. A. F. *GeoAug Reference Earth*, version 1.1.0 (GeoAug Benchmark v8). 2026. Research software. https://doi.org/10.5281/zenodo.25427730
 
 Structured metadata are provided in [CITATION.cff](CITATION.cff), with a [BibTeX entry](CITATION.bib). Version **1.1.0** identifies the software package; **v8** identifies the benchmark implementation under `v8/`.
 
@@ -37,5 +37,5 @@ The v1.0.0 code, examples and commands remain at their original root paths. Its 
 
 Original software, scripts, tests and configuration files are licensed under [BSD-3-Clause](LICENSE). Original documentation, figures and distributed compact synthetic example/validation data are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt); see the [scope of the licenses](LICENSES/README.md).
 
-The initial archival package contains the v8 source, configurations, documentation and compact validation evidence. The full regional arrays are reproducible outputs rather than files included in that source archive. The archival DOI will be recorded here after the record is published. See the [publication package](docs/PUBLIC_RELEASE_DRAFT.md).
+The initial archival package contains the v8 source, configurations, documentation and compact validation evidence. The full regional arrays are reproducible outputs rather than files included in that source archive. Version DOI: [10.5281/zenodo.25427730](https://doi.org/10.5281/zenodo.25427730). Publication date: 2026-12-19. See the [publication package](docs/PUBLIC_RELEASE_DRAFT.md).
 

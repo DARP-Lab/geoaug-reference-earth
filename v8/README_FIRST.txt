@@ -1,5 +1,9 @@
 GeoAug Benchmark v8 - definitive code/documentation package
 
+Software package: GeoAug Reference Earth 1.1.0
+Version DOI: 10.5281/zenodo.25427730 (https://doi.org/10.5281/zenodo.25427730)
+Publication date: 2026-12-19
+
 START HERE:
 1. README.md
 2. docs/GUIA_1P_EXTRACAO_POCOS_VIRTUAIS.md
