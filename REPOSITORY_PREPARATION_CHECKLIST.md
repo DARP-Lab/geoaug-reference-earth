@@ -16,16 +16,18 @@
 - [x] Initial visibility confirmed: private.
 - [x] Petrobras acknowledgement and Cooperation Agreement No. 0050.0126254.24.9 recorded.
 
-## Public release preparation
+## Public release
 
 - [x] Software license selected by the coordinator on 19 December 2026: BSD-3-Clause.
 - [x] Documentation and distributed compact synthetic data terms selected: CC BY 4.0.
 - [x] Benchmark authors and order specified by the project coordinator: Emilson Pereira Leite; José Paulo Marchezi; Maike Antonio Faustino dos Santos. ORCIDs verified and recorded in AUTHORS.md.
 - [x] Public-release preparation requested by the project coordinator on 19 December 2026.
-- [x] Initial proposed deposit scoped to source, documentation and compact evidence; full-resolution arrays remain locally reproducible outputs.
+- [x] Published archive scoped to source, documentation and compact evidence; full-resolution arrays remain locally reproducible outputs.
 - [x] Replace the provisional collective author with the confirmed authors and add BibTeX.
 - [x] Public license texts and their scope added in LICENSE and LICENSES/.
-- [ ] Publish the reviewed versioned source package and add its assigned archival DOI.
+- [x] Repository made public on 19 December 2026.
+- [x] Reviewed source package published on Zenodo: https://doi.org/10.5281/zenodo.25427730.
+- [x] Citation metadata, author ORCIDs and uploaded archive checksum verified.
 
 See [the concrete publication package](docs/PUBLIC_RELEASE_DRAFT.md).
 

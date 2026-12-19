@@ -1,59 +1,42 @@
-# GeoAug publication package
+# GeoAug publication record
 
-## Identity and authors
+## Published software
 
-- Software: **GeoAug Reference Earth 1.1.0**.
-- Benchmark: **GeoAug Benchmark v8**.
-- Authors, in order: **Emilson Pereira Leite; José Paulo Marchezi; Maike Antonio Faustino dos Santos**.
-- ORCIDs and citation formats: [AUTHORS.md](../AUTHORS.md), [CITATION.cff](../CITATION.cff), and [CITATION.bib](../CITATION.bib).
-- Baseline repository commit inspected: `4172f3299aba12eb94b58a1ed4fe8e5c490856cb`.
+**GeoAug Reference Earth 1.1.0**, containing **GeoAug Benchmark v8**, was published on **19 December 2026**.
 
-## Reserved archival record
+- Version DOI: [10.5281/zenodo.25427730](https://doi.org/10.5281/zenodo.25427730).
+- Archived record: https://zenodo.org/records/25427730.
+- Public repository: https://github.com/DARP-Lab/geoaug-reference-earth.
+- Source package: [GeoAug_Reference_Earth_v1.1.0_source.zip](https://zenodo.org/records/25427730/files/GeoAug_Reference_Earth_v1.1.0_source.zip?download=1).
 
-The GitHub repository is public. Zenodo draft [25427730](https://zenodo.org/uploads/25427730) has explicitly reserved version DOI **10.5281/zenodo.25427730** for GeoAug Reference Earth **1.1.0**, containing GeoAug Benchmark **v8**. The publication date prepared for this record is **2026-12-19**. The DOI remains reserved until publication is confirmed; reservation does not establish that the DOI already resolves.
+The Zenodo record is published and its files are openly accessible. The record was deposited directly; automatic GitHub–Zenodo archiving was not enabled for this repository.
 
-## Initial public deposit
+## Authors and citation
 
-The proposed first deposit is a source-code package, with configuration files, documentation, compact validation evidence and tools to extract virtual wells. It includes the self-contained `v8/` implementation, citation and authorship files, acknowledgments, release notes and the adopted license texts.
+Authors, in order: **Emilson Pereira Leite; José Paulo Marchezi; Maike Antonio Faustino dos Santos**. ORCIDs are recorded in [AUTHORS.md](../AUTHORS.md).
 
-The Búzios and SEAL full-resolution arrays total approximately 22 GB and are generated locally from the included code. They are not part of this initial package. They can be deposited later as a linked dataset record if a separate distribution is desired.
+Leite, E. P.; Marchezi, J. P.; dos Santos, M. A. F. (2026). *GeoAug Reference Earth*, version 1.1.0 (GeoAug Benchmark v8). Research software. Zenodo. https://doi.org/10.5281/zenodo.25427730
 
-## Adopted licenses
+Use the version DOI for work relying on this release. Structured formats are provided in [CITATION.cff](../CITATION.cff) and [CITATION.bib](../CITATION.bib).
 
-| Material | License |
-|---|---|
-| Original software, scripts and configuration files | [BSD-3-Clause](https://opensource.org/license/bsd-3-clause) |
-| Original documentation and distributed compact synthetic data | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+## Archive scope and licenses
 
-These licenses were selected by the project coordinator on 19 December 2026. They permit reuse and adaptation, including commercial reuse, subject to their respective attribution/notice conditions. The full texts and scope are included in LICENSE and LICENSES/.
+The archive contains the self-contained v8 source code, configurations, documentation, virtual-well extraction tools, regression tests and compact validation evidence. The approximately 22 GB of full regional arrays are generated locally and are not included in this source archive. Only aggregate calibration statistics are distributed; raw field logs are excluded.
 
-## Prepared record description
+Original software, scripts, tests and configuration files use **BSD-3-Clause**. Original documentation, figures and distributed synthetic data use **CC BY 4.0**. Third-party materials and institutional trademarks retain their own rights. Full texts and scope are in [LICENSE](../LICENSE) and [LICENSES/](../LICENSES/).
 
-GeoAug Reference Earth v1.1.0 provides the GeoAug Benchmark v8 generators, configurations, validation evidence, and virtual-well extraction tools for two synthetic reservoir scenarios: a Búzios carbonate analogue and a deep-water siliciclastic analogue of the Sergipe–Alagoas Basin. Regional geology and stratigraphy control facies membership, mineralogy, porosity, fluids, and diagenetic properties. Constitutive operators distinct from differential effective medium models generate the elastic reference volumes. Exact Zoeppritz forward modelling produces five angle stacks and a full stack. Virtual wells combine geological, petrophysical, elastic, and seismic information with sampling and unit metadata. The software supports controlled evaluation of data augmentation and inversion and reproducible generation of regional arrays. It includes aggregate calibration statistics and excludes raw field logs.
+## Verification
 
-Acknowledgment: supported by Petrobras under Cooperation Agreement No. 0050.0126254.24.9, within the project Data Augmentation Vinculado a Modelos de Física de Rochas, at DeepLab, Institute of Geosciences, Unicamp.
+The source package contains 68 files. Its ZIP CRCs and all 67 entries in the internal checksum manifest were verified, as were the citation schema, author order and ORCIDs. The uploaded file's checksum matches the prepared archive.
 
-The [Zenodo metadata draft](publication/zenodo-metadata.json) records the reserved DOI 10.5281/zenodo.25427730 and the publication date 2026-12-19. It is a preparation file and is not evidence that the Zenodo record has been published.
+- Archive size: 118,304 bytes.
+- SHA-256: `c94883047103db083b4f5e7a9e0f6897447ec3cd7ee2e314422a38639d89d3be`.
+- MD5 shown by Zenodo: `3bdb04c4df5aba6da0a7d1a07a6e94ce`.
 
-## Verification completed for this preparation
+A static review covered all 43 commits reachable from the two pre-publication branches through baseline commit `4172f3299aba12eb94b58a1ed4fe8e5c490856cb`, including 150 text versions and 26 binaries. No raw field logs, real well identifiers, geographic coordinates or credentials were identified in those versioned materials. This was a static review, not a forensic certification. An old environment-specific path remains in Git history; the current guide generator uses package-relative paths.
 
-- All 55 files in the v8 baseline were retrieved and checked against their Git blob identifiers.
-- The v8 source tree contains no LAS/DLIS field logs or regional binary volumes. The real-log calibration summary contains aggregate counts and correlations rather than individual well logs or field coordinates.
-- Source text and relevant metadata/documentation were screened for common credentials and identifiers. This source-package review is not a claim about every object in the entire historical repository.
-- Three environment-specific logo paths in `v8/scripts/make_virtual_well_guide.py` were replaced by optional paths relative to the package. This change affects document generation only.
-- Existing scientific validation evidence is included unchanged. The publication preparation does not constitute a new execution of the full-resolution benchmark.
+Existing full-resolution scientific validation evidence is preserved: Búzios 32/32 checks and SEAL 27/27 checks. The publication preparation did not rerun the full regional models. The repository regression checks passed.
 
-## Final publication sequence
+## Acknowledgment
 
-1. License terms and notices are complete: BSD-3-Clause for original code and CC BY 4.0 for original documentation and distributed compact data.
-2. Build and verify the source archive and its checksums from the reviewed commit.
-3. Publish the intended source package through an approved public repository or a Zenodo software record, preserving the exact version identifier.
-4. For GitHub–Zenodo integration, enable the repository in Zenodo before creating the intended tagged release. A repository visibility change exposes repository history as well as the current tree, so the public source package and the scope of a public repository are separate choices.
-5. After publishing Zenodo record 25427730, verify the version DOI 10.5281/zenodo.25427730 and its landing page, update this preparation status, and use that DOI in Maike's paper.
-
-## Version citation
-
-Leite, E. P.; Marchezi, J. P.; dos Santos, M. A. F. *GeoAug Reference Earth*, version 1.1.0 (GeoAug Benchmark v8). 2026. Research software. https://doi.org/10.5281/zenodo.25427730
-
-The citation metadata and source archive include this explicitly reserved version DOI. Publication of the Zenodo record is still to be confirmed.
-
+Supported by Petrobras under Cooperation Agreement No. 0050.0126254.24.9, within the project Data Augmentation Vinculado a Modelos de Física de Rochas, at DeepLab, Institute of Geosciences, UNICAMP.
