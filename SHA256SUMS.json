@@ -179,12 +179,12 @@
     {
       "path": "docs/User_Guide_EN.pdf",
       "size_bytes": 1330113,
-      "sha256": "a0ce474488de77333a62223209aff699f22facffb368d2b143520381366da76a"
+      "sha256": "b1aa1e157bede87f9f23f84744c0621f997904549d23348d013af5f9d49b3e88"
     },
     {
       "path": "docs/User_Guide_PT.pdf",
       "size_bytes": 1341587,
-      "sha256": "2a6a5d1cd2f973fbc21e58b6d4f3694e77d23932a226e9a51dbd460412e337b5"
+      "sha256": "65e9a935c29b3e4c9fbbb5d144a586236247f1f788d17d05cbaff8c5a64dbbdb"
     },
     {
       "path": "docs/VALIDATION_RULES.md",
