@@ -8,9 +8,11 @@ from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, Tabl
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'docs' / 'GUIA_1P_EXTRACAO_POCOS_VIRTUAIS.pdf'
-DEEPLAB = Path('/mnt/data/user-XPfM65W4cQVHkWAmWXqJPPZi/305ed2dd3d5b42788567748bbca2fa50/mnt/data/avo_branding_work/logos/deeplab.png')
-IG = Path('/mnt/data/logo_horizontal-portal.png')
-UNICAMP = Path('/mnt/data/UNICAMP_logo.svg.png')
+# Optional logos, resolved relative to the v8 package like the other report scripts.
+ASSETS = ROOT / 'assets'
+DEEPLAB = ASSETS / 'deeplab.png'
+IG = ASSETS / 'ig_unicamp.png'
+UNICAMP = ASSETS / 'unicamp.png'
 
 styles = getSampleStyleSheet()
 TITLE = ParagraphStyle('title', parent=styles['Title'], fontName='Helvetica-Bold', fontSize=15.2, leading=17.5, textColor=colors.HexColor('#17324D'), spaceAfter=3)
@@ -58,3 +60,4 @@ story += [rule, Spacer(1,0.06*cm), Paragraph('Script oficial: scripts/extract_vi
 
 doc.build(story)
 print(OUT)
+

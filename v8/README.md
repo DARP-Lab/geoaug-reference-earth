@@ -184,4 +184,4 @@ The committed evidence includes the full-resolution Búzios and SEAL validation 
 
 ## Repository integration
 
-The `v8/` prefix in the GitHub repository keeps the earlier v1.0.0 implementation and commands available at the repository root. Run commands in this document from the `v8/` directory. This private v1.1.0 repository update does not grant public redistribution rights or assign a DOI.
+The `v8/` prefix in the GitHub repository keeps the earlier v1.0.0 implementation and commands available at the repository root. Run commands in this document from the `v8/` directory. The software version is 1.1.0; the benchmark implementation is v8. Authorship is recorded in [AUTHORS.md](../AUTHORS.md). The source uses [BSD-3-Clause](../LICENSE); original documentation and distributed compact data use [CC BY 4.0](../LICENSES/CC-BY-4.0.txt), with [scope specified here](../LICENSES/README.md). See the [publication package](../docs/PUBLIC_RELEASE_DRAFT.md) for the archival scope.

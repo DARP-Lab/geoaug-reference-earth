@@ -1,19 +1,12 @@
 # License status
 
-This repository is currently a **private institutional delivery** prepared for Petrobras under Cooperation Agreement No. 0050.0126254.24.9.
+GeoAug Reference Earth v1.1.0 includes GeoAug Benchmark v8 and was developed under Petrobras–UNICAMP Cooperation Agreement No. 0050.0126254.24.9.
 
-No public open-source or open-data license is granted by this file.
+On 19 December 2026, the project coordinator confirmed the benchmark authors, in order, as **Emilson Pereira Leite; José Paulo Marchezi; Maike Antonio Faustino dos Santos**, and selected the public reuse terms below.
 
-Before any public release, the project team should explicitly confirm:
+- **Original software, scripts, tests and configuration files:** BSD-3-Clause; see [LICENSE](LICENSE).
+- **Original documentation, figures and distributed compact synthetic example/validation data:** CC BY 4.0; see [license scope](LICENSES/README.md) and [full license text](LICENSES/CC-BY-4.0.txt).
 
-1. software license (for example BSD-3-Clause, MIT, Apache-2.0, or another approved license);
-2. dataset license / terms of use;
-3. author and contributor list;
-4. Petrobras acknowledgement / project wording;
-5. whether GitHub and Zenodo records may be made public.
+These terms supersede the previous provisional notice that no public reuse license had been selected. Dependencies, separately identified third-party material and institutional marks remain outside this grant.
 
-Until those decisions are documented, treat the material as project-delivery material rather than an openly licensed public resource.
-
-## Current distribution scope
-
-Access is restricted to the project team and designated Petrobras technical reviewers. This private sharing does not grant redistribution rights and does not constitute an open-source or open-data release.
+Public visibility and DOI assignment are separate publication actions. The repository or an archival record should be described as public only after the corresponding publication has actually completed.

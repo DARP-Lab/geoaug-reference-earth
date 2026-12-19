@@ -17,9 +17,19 @@
       "sha256": "79468e05c45c47a67ab30ecf25d4b71ce750cadbf5f919cc6b2d16598fefc39f"
     },
     {
+      "path": ".zenodo.json",
+      "size_bytes": 2534,
+      "sha256": "e81909fe93362259929ce657c09bc6144d78e28ecdfd672df7aecabcfa810010"
+    },
+    {
       "path": "ACKNOWLEDGMENTS.md",
       "size_bytes": 451,
       "sha256": "80cda736f0c66d33f07be2a842e73f4ba52aeb90db02988e29a6d93817f99614"
+    },
+    {
+      "path": "AUTHORS.md",
+      "size_bytes": 1156,
+      "sha256": "a4601e6ec41c8148bf8e296a5fa287884d71cffeb11158e3aa4d804448fcf1cc"
     },
     {
       "path": "CHANGELOG.md",
@@ -27,19 +37,39 @@
       "sha256": "8d66b473bbe3001a794116bf47f1eaf5c4e4324702c2d91edaeddf38f38cf5d7"
     },
     {
+      "path": "CITATION.bib",
+      "size_bytes": 360,
+      "sha256": "e34d84c109b682dc8d689d3c4a59d95955d300444745580f17d695224f99e526"
+    },
+    {
       "path": "CITATION.cff",
-      "size_bytes": 836,
-      "sha256": "f966c031663d183a1d5912f86f2745cc75d1e79830c7c21064c3d8ff77f21185"
+      "size_bytes": 2030,
+      "sha256": "74e7bd10edbcde2bb267a1e22ef7e5a54e10f16f09ce9e25a6111c57b901a481"
     },
     {
       "path": "ESCOPO_E_DISTRIBUICAO.txt",
-      "size_bytes": 353,
-      "sha256": "011baf0164937b305c1c0b18fc78329d4d29c950b7d33faa83c196c0fb0fa55d"
+      "size_bytes": 922,
+      "sha256": "5710cef1b8646ca7058afa4df2653f079a75de94fa11cb74375f4e7971f2479b"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 1534,
+      "sha256": "f7299e4f4e00a5427d5a5f4a343c24284cca0700d1d23421e6eb890ff8a3d511"
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "size_bytes": 17023,
+      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744"
+    },
+    {
+      "path": "LICENSES/README.md",
+      "size_bytes": 1372,
+      "sha256": "8f4dcf7193560e1521b2be1a4a0949b04e2daa48cbb1ad06f95b55f61d0fb3be"
     },
     {
       "path": "LICENSE_STATUS.md",
-      "size_bytes": 939,
-      "sha256": "4b0d101997ac39b9226943155fcdd7007698636d7ddcca86273f71afea14242e"
+      "size_bytes": 1101,
+      "sha256": "907190685f3fa87a9f308a0f5ae8da7192ec7c3d914a284654e21f5dadc7fab8"
     },
     {
       "path": "QA_REPORT.md",
@@ -48,8 +78,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 2102,
-      "sha256": "6b95f51fc991afe26fc3fdcb9dfaedcd6bb276672b50f745c34c156ca573d8e3"
+      "size_bytes": 3227,
+      "sha256": "efe0e5b139bea81b93bd0e187d119807d4c7394e55612af14efe663e48566205"
     },
     {
       "path": "RELEASE_NOTES.md",
@@ -58,8 +88,8 @@
     },
     {
       "path": "REPOSITORY_PREPARATION_CHECKLIST.md",
-      "size_bytes": 1222,
-      "sha256": "ddc7fe65a13d6353a22887d202edf6594940cc7d18111116aed9eafa7631e162"
+      "size_bytes": 1798,
+      "sha256": "9f51af5c22776ea780c536510d5e76647bf9b25bb6efcb599fb748b941a37143"
     },
     {
       "path": "VERSION",
@@ -103,8 +133,8 @@
     },
     {
       "path": "docs/GITHUB_ZENODO_RELEASE_PLAN.md",
-      "size_bytes": 1631,
-      "sha256": "678dc6200107d320663870d87e7ef47fd36b0c987b19344b3968026b43eb8b7e"
+      "size_bytes": 2087,
+      "sha256": "d2c85c95e2887824dcc0c29423ab0a10a642d568c06804670d4677b781467432"
     },
     {
       "path": "docs/GUIA_1P_EXTRACAO_POCOS_VIRTUAIS.md",
@@ -125,6 +155,11 @@
       "path": "docs/PETROBRAS_DELIVERY_NOTE.md",
       "size_bytes": 1531,
       "sha256": "521b61814b303a2dc1f99657c4f2d44d3589371f4c6c50e4bc010a4a78496b1b"
+    },
+    {
+      "path": "docs/PUBLIC_RELEASE_DRAFT.md",
+      "size_bytes": 5086,
+      "sha256": "85de488ca0c7f175fa5558e1fb582bbcd0338f06cb99570bf28a795c1e3ab146"
     },
     {
       "path": "docs/README_v1.0.0.md",
@@ -220,6 +255,16 @@
       "path": "docs/figures/seal_vertical_vp.png",
       "size_bytes": 410078,
       "sha256": "e36e5a95409acded8bf58d67418ed791a4b630cbef7a647c798df5b65d5f0670"
+    },
+    {
+      "path": "docs/publication/RELEASE_NOTES_v1.1.0.md",
+      "size_bytes": 1472,
+      "sha256": "36deecf49237fafce730efd2556bcbba743aba2b6d9e87d65420980a7e172482"
+    },
+    {
+      "path": "docs/publication/zenodo-metadata.json",
+      "size_bytes": 2534,
+      "sha256": "e81909fe93362259929ce657c09bc6144d78e28ecdfd672df7aecabcfa810010"
     },
     {
       "path": "examples/inspect_model.py",
@@ -388,8 +433,8 @@
     },
     {
       "path": "v8/README.md",
-      "size_bytes": 8195,
-      "sha256": "f61bcf0b11e1737c4c76f5ea8572b36a6fc5999e885704142c199c04db07fd47"
+      "size_bytes": 8497,
+      "sha256": "428e4b1bf301b64e20a96b997a73311b5a332908f21391a0d5e1adbfee90db1b"
     },
     {
       "path": "v8/README_FIRST.txt",
@@ -455,6 +500,11 @@
       "path": "v8/docs/VALIDATION_RULES.md",
       "size_bytes": 3654,
       "sha256": "4ca02e5f8ff8e9cb8d841fed0f9dfeecf8c86cf36217c2998a3d3f75cc271e73"
+    },
+    {
+      "path": "v8/examples/README.md",
+      "size_bytes": 597,
+      "sha256": "55b72b1572157b60f3e26ab54f81fdf437f8703f33a56b77e3986e20e693cfb2"
     },
     {
       "path": "v8/examples/inspect_model.py",
@@ -568,8 +618,8 @@
     },
     {
       "path": "v8/scripts/make_virtual_well_guide.py",
-      "size_bytes": 6342,
-      "sha256": "51222838c3dbcf971a5fc3b8472360cccca8da915df7399aa6aafe8dc3bfd9c0"
+      "size_bytes": 6315,
+      "sha256": "f69721c90833e35c94d139eec40211e41c2055d10dde62189012d4deeb12f1c4"
     },
     {
       "path": "v8/scripts/recompute_seal_elastic_after_shear_floor.py",

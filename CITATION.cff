@@ -1,22 +1,33 @@
 cff-version: 1.2.0
 title: "GeoAug Reference Earth"
-message: "Private institutional v1.1.0 update with GeoAug Benchmark v8. Author list and DOI are to be finalized before any public archival release."
+message: "If you use GeoAug Reference Earth or GeoAug Benchmark v8, please cite this software."
 type: software
+license: BSD-3-Clause
 version: "1.1.0"
 date-released: "2026-11-20"
 authors:
-  - name: "DeepLab GeoAug team"
+  - family-names: "Leite"
+    given-names: "Emilson Pereira"
+    affiliation: "Institute of Geosciences, University of Campinas (UNICAMP)"
+    orcid: "https://orcid.org/0000-0003-1691-6243"
+  - family-names: "Marchezi"
+    given-names: "José Paulo"
+    affiliation: "Institute of Geosciences, University of Campinas (UNICAMP)"
+    orcid: "https://orcid.org/0000-0002-2904-6411"
+  - family-names: "dos Santos"
+    given-names: "Maike Antonio Faustino"
+    affiliation: "Institute of Geosciences, University of Campinas (UNICAMP)"
+    orcid: "https://orcid.org/0000-0001-8735-0617"
 repository-code: "https://github.com/DARP-Lab/geoaug-reference-earth"
+url: "https://github.com/DARP-Lab/geoaug-reference-earth"
 abstract: >-
-  Regional synthetic geological-geophysical reference Earths for the Buzios
-  carbonate and SEAL deep-water siliciclastic analogues. The v8 implementation
-  includes continuous facies memberships, multivariate petrophysical validation,
-  independent elastic truth and exact-Zoeppritz PP seismic products.
+  GeoAug Reference Earth v1.1.0 provides the GeoAug Benchmark v8 generators, configurations, validation evidence, and virtual-well extraction tools for two synthetic reservoir scenarios: a Búzios carbonate analogue and a deep-water siliciclastic analogue of the Sergipe–Alagoas Basin. Regional geology and stratigraphy control facies membership, mineralogy, porosity, fluids, and diagenetic properties. Constitutive operators distinct from differential effective medium models generate the elastic reference volumes. Exact Zoeppritz forward modelling produces five angle stacks and a full stack. Virtual wells combine geological, petrophysical, elastic, and seismic information with sampling and unit metadata. The software supports controlled evaluation of data augmentation and inversion and reproducible generation of regional arrays. It includes aggregate calibration statistics and excludes raw field logs.
 keywords:
   - geophysics
   - rock physics
   - synthetic benchmark
   - data augmentation
   - seismic
-  - out-of-distribution
-  - digital subsurface
+  - carbonate reservoirs
+  - siliciclastic reservoirs
+
