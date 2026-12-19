@@ -1,0 +1,41 @@
+{
+  "title": "GeoAug Reference Earth",
+  "upload_type": "software",
+  "version": "1.1.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Leite, Emilson Pereira",
+      "affiliation": "Institute of Geosciences, University of Campinas (UNICAMP)",
+      "orcid": "0000-0003-1691-6243"
+    },
+    {
+      "name": "Marchezi, José Paulo",
+      "affiliation": "Institute of Geosciences, University of Campinas (UNICAMP)",
+      "orcid": "0000-0002-2904-6411"
+    },
+    {
+      "name": "dos Santos, Maike Antonio Faustino",
+      "affiliation": "Institute of Geosciences, University of Campinas (UNICAMP)",
+      "orcid": "0000-0001-8735-0617"
+    }
+  ],
+  "description": "<p>GeoAug Reference Earth v1.1.0 provides the GeoAug Benchmark v8 generators, configurations, validation evidence, and virtual-well extraction tools for two synthetic reservoir scenarios: a Búzios carbonate analogue and a deep-water siliciclastic analogue of the Sergipe–Alagoas Basin. Regional geology and stratigraphy control facies membership, mineralogy, porosity, fluids, and diagenetic properties. Constitutive operators distinct from differential effective medium models generate the elastic reference volumes. Exact Zoeppritz forward modelling produces five angle stacks and a full stack. Virtual wells combine geological, petrophysical, elastic, and seismic information with sampling and unit metadata. The software supports controlled evaluation of data augmentation and inversion and reproducible generation of regional arrays. It includes aggregate calibration statistics and excludes raw field logs.</p><p>Supported by Petrobras under Cooperation Agreement No. 0050.0126254.24.9, within the project Data Augmentation Vinculado a Modelos de Física de Rochas, at DeepLab, Institute of Geosciences, Unicamp.</p><p>Original source code, scripts and configuration files are licensed under BSD-3-Clause. Original documentation and distributed compact synthetic example/validation data are licensed under CC BY 4.0, as specified in the archive. Full-resolution regional arrays are reproduced locally and are not included in this source deposit.</p>",
+  "keywords": [
+    "geophysics",
+    "rock physics",
+    "synthetic benchmark",
+    "data augmentation",
+    "seismic",
+    "carbonate reservoirs",
+    "siliciclastic reservoirs"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/DARP-Lab/geoaug-reference-earth",
+      "relation": "isSupplementTo"
+    }
+  ],
+  "access_right": "open",
+  "license": "bsd-3-clause"
+}

@@ -1,59 +1,23 @@
-# GitHub + Zenodo release plan
+# GitHub and Zenodo publication plan
 
-## Stage 1 — Petrobras technical delivery
+## Prepared identity
 
-Recommended initial state: **private GitHub repository**.
+The intended software version is **GeoAug Reference Earth 1.1.0**, containing **GeoAug Benchmark v8**. The earlier private delivery versions are retained in the repository history.
 
-Repository contents:
+Authors: **Emilson Pereira Leite; José Paulo Marchezi; Maike Antonio Faustino dos Santos**. The order was specified by the project coordinator on 19 December 2026. Their verified ORCIDs are recorded in [AUTHORS.md](../AUTHORS.md) and [CITATION.cff](../CITATION.cff).
 
-- code, configs and tests;
-- documentation in English and Portuguese;
-- figures and quick-validation examples;
-- example virtual wells;
-- checksums and release notes;
-- no full-resolution multi-gigabyte volume trees in Git history.
+## Reviewable package
 
-## Stage 2 — technical acceptance / internal review
+The scope, checks completed, adopted licenses and record description are collected in [PUBLIC_RELEASE_DRAFT.md](PUBLIC_RELEASE_DRAFT.md). The initial proposed public deposit contains the v8 generators, configuration files, documentation, virtual-well tools and compact validation evidence. Full regional arrays are reproduced locally and may be archived separately later.
 
-Before public release, confirm:
+## Remaining publication steps
 
-- license;
-- final authors and contributor roles;
-- acknowledgements;
-- Petrobras wording and approval for public dissemination;
-- final repository name;
-- whether large datasets can be deposited openly.
+1. Licenses are selected and included: BSD-3-Clause for the software; CC BY 4.0 for original documentation and distributed compact data.
+2. Assemble the versioned source archive and verify its manifest.
+3. Choose the public repository scope; making the existing repository public also exposes its existing history.
+4. If using GitHub–Zenodo integration, connect and enable the repository before publishing the versioned GitHub release. The intended tag for the current software version is `v1.1.0`, after checking that it is still unused.
+5. Alternatively, upload the reviewed source archive to a Zenodo software draft. Use the authorship and description in [publication/zenodo-metadata.json](publication/zenodo-metadata.json), setting the actual publication date. The selected license is already included.
+6. Publish the record, add the assigned version DOI to the citation metadata, and cite that DOI in manuscripts using the benchmark.
 
-## Stage 3 — GitHub release
+A DOI may be reserved in a Zenodo draft to include it in archive files before publication. It must be described as reserved until the record is published. No DOI has yet been assigned to this preparation.
 
-Suggested release tag: `v1.0.0`.
-
-Attach:
-
-- source-code archive;
-- English and Portuguese user guides;
-- checksum manifest;
-- small quick-validation examples.
-
-## Stage 4 — Zenodo DOI
-
-Connect Zenodo to the GitHub repository and archive the tagged release.
-
-The Zenodo record should include:
-
-- software release DOI;
-- title and abstract consistent with GitHub;
-- full author list and ORCIDs;
-- project / funding acknowledgements;
-- keywords;
-- related identifiers for any full-resolution dataset record.
-
-## Stage 5 — dataset DOI
-
-If the full-resolution volumes are distributed separately, create a dedicated dataset record. Link software and dataset records in both directions using related identifiers.
-
-## Suggested repository name
-
-`geoaug-reference-earth`
-
-The name emphasizes that the primary product is the fully observed Synthetic Reference Earth, while benchmarking is an optional experimental layer.

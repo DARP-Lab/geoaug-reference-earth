@@ -1,6 +1,14 @@
 # GeoAug Reference Earth
 
-Private benchmark for the Petrobras Data Augmentation project, developed by DeepLab, Institute of Geosciences, Unicamp, under Cooperation Agreement No. 0050.0126254.24.9.
+Synthetic geological and geophysical benchmarks for the Petrobras Data Augmentation project, developed at DeepLab, Institute of Geosciences, Unicamp, under Cooperation Agreement No. 0050.0126254.24.9.
+
+**Authors:** Emilson Pereira Leite, José Paulo Marchezi, and Maike Antonio Faustino dos Santos. See [authors and ORCIDs](AUTHORS.md).
+
+## How to cite
+
+Leite, E. P.; Marchezi, J. P.; dos Santos, M. A. F. *GeoAug Reference Earth*, version 1.1.0 (GeoAug Benchmark v8). 2026. Research software. https://github.com/DARP-Lab/geoaug-reference-earth
+
+Structured metadata are provided in [CITATION.cff](CITATION.cff), with a [BibTeX entry](CITATION.bib). Version **1.1.0** identifies the software package; **v8** identifies the benchmark implementation under `v8/`.
 
 ## Current benchmark: v8
 
@@ -25,4 +33,9 @@ The definitive package shared with the project team contains the PDF guides, sou
 
 The v1.0.0 code, examples and commands remain at their original root paths. Its [original README](docs/README_v1.0.0.md) documents those interfaces, including `run_full_models.sh`, `run_full_models.bat` and `scripts/generate_models.py`. The v8 implementation lives under `v8/`, so existing v1.0.0 commands continue to work.
 
-This repository remains private project-delivery material. No public reuse license or dataset DOI is asserted; see [license status](LICENSE_STATUS.md).
+## License and archival publication
+
+Original software, scripts, tests and configuration files are licensed under [BSD-3-Clause](LICENSE). Original documentation, figures and distributed compact synthetic example/validation data are licensed under [CC BY 4.0](LICENSES/CC-BY-4.0.txt); see the [scope of the licenses](LICENSES/README.md).
+
+The initial archival package contains the v8 source, configurations, documentation and compact validation evidence. The full regional arrays are reproducible outputs rather than files included in that source archive. The archival DOI will be recorded here after the record is published. See the [publication package](docs/PUBLIC_RELEASE_DRAFT.md).
+

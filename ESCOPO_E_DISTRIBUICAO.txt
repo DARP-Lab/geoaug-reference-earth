@@ -1,5 +1,11 @@
-Pacote técnico completo preparado para entrega institucional no âmbito Petrobras–UNICAMP.
-Termo de Cooperação: 0050.0126254.24.9.
-Acesso externo restrito aos revisores técnicos Petrobras designados pelo coordenador do projeto.
-Não destinado, por si só, a publicação pública.
-Não há licença open source ou open data aplicada neste pacote.
+GeoAug Reference Earth v1.1.0, contendo o GeoAug Benchmark v8.
+Projeto Petrobras–UNICAMP; Termo de Cooperação 0050.0126254.24.9.
+Autoria: Emilson Pereira Leite; José Paulo Marchezi; Maike Antonio Faustino dos Santos.
+Licenças selecionadas pelo coordenador em 19/12/2026:
+- Código, scripts, testes e configurações originais: BSD-3-Clause.
+- Documentação, figuras e dados sintéticos compactos originais distribuídos: CC BY 4.0.
+Ver LICENSE e LICENSES/README.md para textos e escopo.
+Escopo da publicação inicial: fontes v8, configurações, documentação e evidências/exemplos sintéticos compactos.
+Perfis brutos e coordenadas de campo reais não fazem parte desse pacote.
+Os volumes regionais completos são reproduzidos localmente a partir do código; não estão incluídos no arquivo fonte inicial.
+A atribuição de DOI e a disponibilização pública serão registradas após a publicação efetiva.
